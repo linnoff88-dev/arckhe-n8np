@@ -36,7 +36,7 @@ Isso vai:
 - Compilar o site
 - Criar branch `gh-pages`
 - Fazer push automaticamente
-- Seu site estará em: **https://linnoff88-dev.github.io/arckhe-/**
+- Seu site estará em: **https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/**
 
 ### 4. Configurar GitHub Pages (no navegador)
 
@@ -86,7 +86,7 @@ mkdocs gh-deploy
 ## 🌐 URLs Importantes
 
 - **Repositório:** https://github.com/linnoff88-dev/N8Np
-- **Site (após deploy):** https://linnoff88-dev.github.io/arckhe-/
+- **Site (após deploy):** https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 - **Settings Pages:** https://github.com/linnoff88-dev/arckhe-n8np/settings/pages
 
 ---
@@ -119,7 +119,7 @@ git push -u origin main
 - [ ] Arquivos visíveis em https://github.com/linnoff88-dev/N8Np
 - [ ] `mkdocs gh-deploy` executado
 - [ ] GitHub Pages configurado (Settings > Pages)
-- [ ] Site acessível em https://linnoff88-dev.github.io/arckhe-/
+- [ ] Site acessível em https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 - [ ] Busca funcionando
 - [ ] Workflows listados corretamente
 
@@ -130,7 +130,7 @@ git push -u origin main
 Seu site de documentaçêo está no ar!
 
 Compartilhe com a comunidade:
-- Link do site: https://linnoff88-dev.github.io/arckhe-/
+- Link do site: https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 - Link do repo: https://github.com/linnoff88-dev/N8Np
 
 ---

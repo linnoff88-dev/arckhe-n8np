@@ -94,5 +94,5 @@ python3 inventory_workflows.py
 ## Links
 
 - GitHub N8Np: https://github.com/linnoff88-dev/N8Np
-- GitHub Pages: https://linnoff88-dev.github.io/arckhe-/
+- GitHub Pages: https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 - Telegram VIP: https://t.me/c/2494913847/

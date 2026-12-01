@@ -13,7 +13,7 @@
 |------|-------|
 | **Local** | `/home/nmaldaner/projetos/N8Np` |
 | **GitHub** | https://github.com/linnoff88-dev/N8Np |
-| **GitHub Pages** | https://linnoff88-dev.github.io/arckhe-/ |
+| **GitHub Pages** | https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/ |
 | **Telegram VIP** | https://t.me/c/2494913847/ |
 
 ### Repositorios Externos (Clonados em doc/)
@@ -490,7 +490,7 @@ find doc/zengfr -name "*.json" | wc -l
 ```
 
 ### Via Interface Web
-- Acesse: https://linnoff88-dev.github.io/arckhe-/
+- Acesse: https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 - Use os filtros de fonte e categoria
 - Baixe workflows individuais
 

@@ -1,7 +1,7 @@
 {
   "name": "n8np",
   "version": "1.0.0",
-  "description": "[![MkDocs](https://img.shields.io/badge/docs-mkdocs-blue)](https://linnoff88-dev.github.io/arckhe-/) [![Material for MkDocs](https://img.shields.io/badge/theme-material-00C7B7)](https://squidfunk.github.io/mkdocs-material/) [![Workflows](https://img.shields.io/badge/workflows-532-success)](https://linnoff88-dev.github.io/arckhe-/workflows/) [![License](https://img.shields.io/badge/license-Community-orange)](LICENSE)",
+  "description": "[![MkDocs](https://img.shields.io/badge/docs-mkdocs-blue)](https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/) [![Material for MkDocs](https://img.shields.io/badge/theme-material-00C7B7)](https://squidfunk.github.io/mkdocs-material/) [![Workflows](https://img.shields.io/badge/workflows-532-success)](https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/workflows/) [![License](https://img.shields.io/badge/license-Community-orange)](LICENSE)",
   "main": "index.js",
   "directories": {
     "doc": "doc"

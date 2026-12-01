@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>N8Np - Biblioteca de Workflows n8n</title>
@@ -10,18 +11,18 @@
 
         /* Header */
         .header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); padding: 2rem; text-align: center; border-bottom: 1px solid #334155; }
-        .header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; background: linear-gradient(90deg, #697B93, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         .header p { color: #94a3b8; font-size: 1.1rem; }
         .stats { display: flex; justify-content: center; gap: 2rem; margin-top: 1rem; flex-wrap: wrap; }
         .stat { background: #1e293b; padding: 0.75rem 1.5rem; border-radius: 8px; border: 1px solid #334155; }
-        .stat-value { font-size: 1.5rem; font-weight: bold; color: #38bdf8; }
+        .stat-value { font-size: 1.5rem; font-weight: bold; color: #697B93; }
         .stat-label { font-size: 0.875rem; color: #94a3b8; }
 
         /* Search */
         .search-container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
         .search-box { display: flex; gap: 0.5rem; }
         .search-input { flex: 1; padding: 1rem 1.5rem; font-size: 1.1rem; border: 2px solid #334155; border-radius: 12px; background: #1e293b; color: #e2e8f0; outline: none; transition: border-color 0.2s; }
-        .search-input:focus { border-color: #38bdf8; }
+        .search-input:focus { border-color: #697B93; }
         .search-input::placeholder { color: #64748b; }
 
         /* Layout */
@@ -34,15 +35,15 @@
         .category-list { list-style: none; }
         .category-item { padding: 0.5rem 0.75rem; margin: 0.25rem 0; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background 0.2s; }
         .category-item:hover { background: #334155; }
-        .category-item.active { background: #38bdf8; color: #0f172a; }
-        .category-item.active .category-count { background: #0f172a; color: #38bdf8; }
+        .category-item.active { background: #697B93; color: #0f172a; }
+        .category-item.active .category-count { background: #0f172a; color: #697B93; }
         .category-count { background: #334155; padding: 0.125rem 0.5rem; border-radius: 999px; font-size: 0.75rem; }
 
         /* Modules */
         .module-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
         .module-tag { background: #334155; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.75rem; cursor: pointer; transition: all 0.2s; border: 1px solid transparent; }
-        .module-tag:hover { border-color: #38bdf8; }
-        .module-tag.active { background: #38bdf8; color: #0f172a; }
+        .module-tag:hover { border-color: #697B93; }
+        .module-tag.active { background: #697B93; color: #0f172a; }
 
         /* Main Content */
         .main { flex: 1; min-width: 0; }
@@ -53,7 +54,7 @@
         /* Workflow Grid */
         .workflow-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1rem; }
         .workflow-card { background: #1e293b; border-radius: 12px; padding: 1.25rem; border: 1px solid #334155; transition: all 0.2s; cursor: pointer; }
-        .workflow-card:hover { border-color: #38bdf8; transform: translateY(-2px); box-shadow: 0 4px 20px rgba(56, 189, 248, 0.1); }
+        .workflow-card:hover { border-color: #697B93; transform: translateY(-2px); box-shadow: 0 4px 20px rgba(56, 189, 248, 0.1); }
         .workflow-name { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; color: #f1f5f9; }
         .workflow-meta { display: flex; gap: 1rem; margin-bottom: 0.75rem; font-size: 0.875rem; color: #64748b; }
         .workflow-categories { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-bottom: 0.75rem; }
@@ -74,7 +75,7 @@
         .modal-section-title { font-size: 0.875rem; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-bottom: 0.5rem; }
         .modal-footer { padding: 1.5rem; border-top: 1px solid #334155; display: flex; gap: 1rem; justify-content: flex-end; }
         .btn { padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: 500; cursor: pointer; transition: all 0.2s; border: none; }
-        .btn-primary { background: #38bdf8; color: #0f172a; }
+        .btn-primary { background: #697B93; color: #0f172a; }
         .btn-primary:hover { background: #0ea5e9; }
         .btn-secondary { background: #334155; color: #e2e8f0; }
         .btn-secondary:hover { background: #475569; }
@@ -84,7 +85,7 @@
 
         /* Loading */
         .loading { text-align: center; padding: 4rem; color: #64748b; }
-        .loading-spinner { width: 40px; height: 40px; border: 3px solid #334155; border-top-color: #38bdf8; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 1rem; }
+        .loading-spinner { width: 40px; height: 40px; border: 3px solid #334155; border-top-color: #697B93; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 1rem; }
         @keyframes spin { to { transform: rotate(360deg); } }
 
         /* Responsive */

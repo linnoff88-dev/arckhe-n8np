@@ -45,11 +45,11 @@
 ## 🎉 SITE NO AR!
 
 O site está disponível em:
-**https://linnoff88-dev.github.io/arckhe-/**
+**https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/**
 
 ### Como Acessar:
 1. **Repositório:** https://github.com/linnoff88-dev/N8Np
-2. **Site:** https://linnoff88-dev.github.io/arckhe-/
+2. **Site:** https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 3. **Configurações Pages:** https://github.com/linnoff88-dev/arckhe-n8np/settings/pages
 
 ### O que está disponível:
@@ -128,7 +128,7 @@ mkdocs gh-deploy
 https://github.com/linnoff88-dev/N8Np
 
 **Site (após deploy):**
-https://linnoff88-dev.github.io/arckhe-/
+https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 
 ---
 

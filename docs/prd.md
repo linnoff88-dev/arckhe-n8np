@@ -495,7 +495,7 @@ Bot: [Mostra card do WhatsApp Agent]
 
 ## 10. Referencias
 
-- Site atual: https://linnoff88-dev.github.io/arckhe-/
+- Site atual: https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 - Repositorio: https://github.com/linnoff88-dev/N8Np
 - Comunidade: https://t.me/n8np
 - n8n Docs: https://docs.n8n.io/

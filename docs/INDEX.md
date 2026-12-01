@@ -100,7 +100,7 @@ docs/
 ## Contato
 
 - **Repositorio:** https://github.com/linnoff88-dev/N8Np
-- **Site atual:** https://linnoff88-dev.github.io/arckhe-/
+- **Site atual:** https://linnoff88-dev.github.io/arckhe-n8np/arckhe-/
 - **Comunidade:** https://t.me/n8np
 
 ---

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>N8Np - Biblioteca de Workflows n8n</title>
@@ -10,27 +11,27 @@
 
         /* Header */
         .header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); padding: 2rem; text-align: center; border-bottom: 1px solid #334155; }
-        .header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; background: linear-gradient(90deg, #697B93, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         .header p { color: #94a3b8; font-size: 1.1rem; }
         .stats { display: flex; justify-content: center; gap: 2rem; margin-top: 1rem; flex-wrap: wrap; }
         .stat { background: #1e293b; padding: 0.75rem 1.5rem; border-radius: 8px; border: 1px solid #334155; }
-        .stat-value { font-size: 1.5rem; font-weight: bold; color: #38bdf8; }
+        .stat-value { font-size: 1.5rem; font-weight: bold; color: #697B93; }
         .stat-label { font-size: 0.875rem; color: #94a3b8; }
 
         /* Source Tabs */
         .source-tabs { display: flex; justify-content: center; gap: 0.5rem; padding: 1rem; flex-wrap: wrap; background: #1e293b; border-bottom: 1px solid #334155; }
         .source-tab { padding: 0.5rem 1rem; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 2px solid transparent; background: #0f172a; font-size: 0.875rem; display: flex; align-items: center; gap: 0.5rem; }
         .source-tab:hover { border-color: #475569; }
-        .source-tab.active { border-color: var(--tab-color, #38bdf8); background: rgba(56, 189, 248, 0.1); }
+        .source-tab.active { border-color: var(--tab-color, #697B93); background: rgba(56, 189, 248, 0.1); }
         .source-tab .count { background: #334155; padding: 0.125rem 0.5rem; border-radius: 999px; font-size: 0.7rem; }
-        .source-tab.active .count { background: var(--tab-color, #38bdf8); color: #0f172a; }
+        .source-tab.active .count { background: var(--tab-color, #697B93); color: #0f172a; }
         .source-dot { width: 8px; height: 8px; border-radius: 50%; }
 
         /* Search */
         .search-container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
         .search-box { display: flex; gap: 0.5rem; }
         .search-input { flex: 1; padding: 1rem 1.5rem; font-size: 1.1rem; border: 2px solid #334155; border-radius: 12px; background: #1e293b; color: #e2e8f0; outline: none; transition: border-color 0.2s; }
-        .search-input:focus { border-color: #38bdf8; }
+        .search-input:focus { border-color: #697B93; }
         .search-input::placeholder { color: #64748b; }
 
         /* Layout */
@@ -43,15 +44,15 @@
         .category-list { list-style: none; }
         .category-item { padding: 0.5rem 0.75rem; margin: 0.25rem 0; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background 0.2s; }
         .category-item:hover { background: #334155; }
-        .category-item.active { background: #38bdf8; color: #0f172a; }
-        .category-item.active .category-count { background: #0f172a; color: #38bdf8; }
+        .category-item.active { background: #697B93; color: #0f172a; }
+        .category-item.active .category-count { background: #0f172a; color: #697B93; }
         .category-count { background: #334155; padding: 0.125rem 0.5rem; border-radius: 999px; font-size: 0.75rem; }
 
         /* Modules */
         .module-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
         .module-tag { background: #334155; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.75rem; cursor: pointer; transition: all 0.2s; border: 1px solid transparent; }
-        .module-tag:hover { border-color: #38bdf8; }
-        .module-tag.active { background: #38bdf8; color: #0f172a; }
+        .module-tag:hover { border-color: #697B93; }
+        .module-tag.active { background: #697B93; color: #0f172a; }
 
         /* Main Content */
         .main { flex: 1; min-width: 0; }
@@ -60,7 +61,7 @@
         .sort-select { background: #1e293b; border: 1px solid #334155; color: #e2e8f0; padding: 0.5rem 1rem; border-radius: 8px; }
 
         /* VIP Badge */
-        .vip-badge { background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 50%, #f59e0b 100%); color: #0f172a; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4); transition: all 0.2s; }
+        .vip-badge { background: linear-gradient(135deg, #6C67BD 0%, #AA85B1 50%, #6C67BD 100%); color: #0f172a; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4); transition: all 0.2s; }
         .vip-badge:hover { transform: scale(1.1); box-shadow: 0 4px 12px rgba(245, 158, 11, 0.6); }
 
         /* AI Badge */
@@ -72,7 +73,7 @@
         /* Workflow Grid */
         .workflow-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1rem; }
         .workflow-card { background: #1e293b; border-radius: 12px; overflow: hidden; border: 1px solid #334155; transition: all 0.2s; cursor: pointer; }
-        .workflow-card:hover { border-color: #38bdf8; transform: translateY(-2px); box-shadow: 0 4px 20px rgba(56, 189, 248, 0.1); }
+        .workflow-card:hover { border-color: #697B93; transform: translateY(-2px); box-shadow: 0 4px 20px rgba(56, 189, 248, 0.1); }
         .workflow-thumbnail { width: 100%; height: 180px; object-fit: cover; background: #0f172a; }
         .workflow-thumbnail-placeholder { width: 100%; height: 120px; background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); display: flex; align-items: center; justify-content: center; color: #475569; font-size: 2rem; }
         .workflow-content { padding: 1rem; }
@@ -97,7 +98,7 @@
         .modal-section-title { font-size: 0.875rem; font-weight: 600; color: #94a3b8; text-transform: uppercase; margin-bottom: 0.5rem; }
         .modal-footer { padding: 1.5rem; border-top: 1px solid #334155; display: flex; gap: 1rem; justify-content: flex-end; }
         .btn { padding: 0.75rem 1.5rem; border-radius: 8px; font-weight: 500; cursor: pointer; transition: all 0.2s; border: none; }
-        .btn-primary { background: #38bdf8; color: #0f172a; }
+        .btn-primary { background: #697B93; color: #0f172a; }
         .btn-primary:hover { background: #0ea5e9; }
         .btn-secondary { background: #334155; color: #e2e8f0; }
         .btn-secondary:hover { background: #475569; }
@@ -108,7 +109,7 @@
         /* Image Gallery */
         .image-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.75rem; }
         .gallery-image { width: 100%; height: 120px; object-fit: cover; border-radius: 8px; cursor: pointer; transition: transform 0.2s; border: 2px solid transparent; }
-        .gallery-image:hover { transform: scale(1.05); border-color: #38bdf8; }
+        .gallery-image:hover { transform: scale(1.05); border-color: #697B93; }
         .image-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 2000; justify-content: center; align-items: center; padding: 2rem; }
         .image-modal.active { display: flex; }
         .image-modal img { max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 8px; }
@@ -116,7 +117,7 @@
 
         /* Loading */
         .loading { text-align: center; padding: 4rem; color: #64748b; }
-        .loading-spinner { width: 40px; height: 40px; border: 3px solid #334155; border-top-color: #38bdf8; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 1rem; }
+        .loading-spinner { width: 40px; height: 40px; border: 3px solid #334155; border-top-color: #697B93; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 1rem; }
         @keyframes spin { to { transform: rotate(360deg); } }
 
         /* Responsive */
@@ -259,7 +260,7 @@
 
             // All sources tab
             let html = `
-                <div class="source-tab ${!activeSource ? 'active' : ''}" onclick="selectSource(null)" style="--tab-color: #38bdf8">
+                <div class="source-tab ${!activeSource ? 'active' : ''}" onclick="selectSource(null)" style="--tab-color: #697B93">
                     <span>Todas</span>
                     <span class="count">${allWorkflows.length.toLocaleString()}</span>
                 </div>
