@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å¡â¬ N8Np - Biblioteca de Workflows n8n & AI Agents
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -94,7 +94,7 @@ Acesse: http://127.0.0.1:8000
 ## ê°Å¸ââ Estrutura do RepositêÂ³rio
 
 ```
-N8Np/
+arckhe-n8np/
 ê¢âÅê¢ââ¬ê¢ââ¬ Ref/                          # 532 workflows organizados por têÂ³pico
 ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ 2494913847/              # Grupo do Telegram
 ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ [topic_id]/          # TêÂ³pico individual
@@ -185,6 +185,6 @@ ConteêÂºdo compartilhado pela comunidade N8Np para uso educacional.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

@@ -33,7 +33,7 @@
 
 ### Inventario Completo
 ```
-/home/nmaldaner/projetos/N8Np/workflow_inventory.json
+/home/nmaldaner/projetos/arckhe-n8np/workflow_inventory.json
 ```
 - 12.383 workflows indexados
 - Categorias, nodes, tags

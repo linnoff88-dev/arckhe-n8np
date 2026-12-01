@@ -35,7 +35,7 @@ Isso irá:
 1. Fazer build do site
 2. Criar/atualizar branch `gh-pages`
 3. Fazer push para GitHub
-4. Site disponível em: `https://[seu-usuario].github.io/N8Np/`
+4. Site disponível em: `https://[seu-usuario].github.io/arckhe-n8np/`
 
 ### Netlify
 

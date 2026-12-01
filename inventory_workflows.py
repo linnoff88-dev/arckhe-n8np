@@ -11,7 +11,7 @@ from collections import defaultdict
 import re
 
 # Diretorio base
-BASE_DIR = Path("/home/nmaldaner/projetos/N8Np/doc")
+BASE_DIR = Path("/home/nmaldaner/projetos/arckhe-n8np/doc")
 
 # Fontes de workflows
 SOURCES = {
@@ -167,16 +167,16 @@ def extract_workflow_info(json_path, source_id, source_info):
         if source_id == 'n8np':
             folder = json_path.parent
             for img in folder.glob("*.jpg"):
-                rel_path = str(img).replace("/home/nmaldaner/projetos/N8Np/", "")
+                rel_path = str(img).replace("/home/nmaldaner/projetos/arckhe-n8np/", "")
                 images.append(rel_path)
             for img in folder.glob("*.png"):
-                rel_path = str(img).replace("/home/nmaldaner/projetos/N8Np/", "")
+                rel_path = str(img).replace("/home/nmaldaner/projetos/arckhe-n8np/", "")
                 images.append(rel_path)
             images.sort()
             thumbnail = images[0] if images else None
 
         # Caminho relativo
-        rel_path = str(json_path).replace("/home/nmaldaner/projetos/N8Np/", "")
+        rel_path = str(json_path).replace("/home/nmaldaner/projetos/arckhe-n8np/", "")
 
         # Folder ID (para link do telegram)
         folder_id = json_path.parent.name
@@ -308,7 +308,7 @@ def main():
         'workflows': all_workflows
     }
 
-    output_path = Path("/home/nmaldaner/projetos/N8Np/workflow_inventory.json")
+    output_path = Path("/home/nmaldaner/projetos/arckhe-n8np/workflow_inventory.json")
     with open(output_path, 'w', encoding='utf-8') as f:
         json.dump(output_data, f, ensure_ascii=False, indent=2)
 

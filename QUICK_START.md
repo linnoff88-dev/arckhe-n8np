@@ -40,7 +40,7 @@ Isso vai:
 
 ### 4. Configurar GitHub Pages (no navegador)
 
-1. Vá em: https://github.com/linnoff88-dev/N8Np/settings/pages
+1. Vá em: https://github.com/linnoff88-dev/arckhe-n8np/settings/pages
 2. Em "Source", selecione: **Deploy from a branch**
 3. Em "Branch", selecione: **gh-pages** / (root)
 4. Clique em **Save**
@@ -52,7 +52,7 @@ Aguarde 1-2 minutos e seu site estará no ar!
 ## 📂 Estrutura do Projeto
 
 ```
-N8Np/
+arckhe-n8np/
 ├── Ref/              ← Seus 532 workflows
 ├── n8np-docs/        ← Site MkDocs
 │   ├── docs/        ← Conteúdo markdown
@@ -87,7 +87,7 @@ mkdocs gh-deploy
 
 - **Repositório:** https://github.com/linnoff88-dev/N8Np
 - **Site (após deploy):** https://linnoff88-dev.github.io/arckhe-/
-- **Settings Pages:** https://github.com/linnoff88-dev/N8Np/settings/pages
+- **Settings Pages:** https://github.com/linnoff88-dev/arckhe-n8np/settings/pages
 
 ---
 

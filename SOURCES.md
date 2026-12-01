@@ -20,7 +20,7 @@ O N8Np agrega workflows n8n de multiplas fontes em um unico sistema de busca e n
 ## Estrutura de Diretorios
 
 ```
-N8Np/
+arckhe-n8np/
 ├── doc/
 │   ├── 2494913847/          # N8Np VIP (Telegram)
 │   ├── zengfr/              # zengfr collection

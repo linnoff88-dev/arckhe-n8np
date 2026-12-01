@@ -9,7 +9,7 @@ This is a reference repository containing n8n workflow examples, documentation, 
 ## Repository Structure
 
 ```
-N8Np/
+arckhe-n8np/
 └── doc/
     └── 2494913847/
         ├── [topic_id]/

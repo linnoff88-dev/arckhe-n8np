@@ -50,7 +50,7 @@ O site está disponível em:
 ### Como Acessar:
 1. **Repositório:** https://github.com/linnoff88-dev/N8Np
 2. **Site:** https://linnoff88-dev.github.io/arckhe-/
-3. **Configurações Pages:** https://github.com/linnoff88-dev/N8Np/settings/pages
+3. **Configurações Pages:** https://github.com/linnoff88-dev/arckhe-n8np/settings/pages
 
 ### O que está disponível:
 - ✅ 532 workflows catalogados

@@ -66,7 +66,7 @@ mkdocs build
 ```bash
 cd n8np-docs
 mkdocs gh-deploy
-# Site disponível em: https://[seu-usuario].github.io/N8Np/
+# Site disponível em: https://[seu-usuario].github.io/arckhe-n8np/
 ```
 
 ---
@@ -127,7 +127,7 @@ Para cada workflow:
 ## 📁 ESTRUTURA DE ARQUIVOS
 
 ```
-N8Np/
+arckhe-n8np/
 ├── Ref/                          # Seus workflows originais (intactos)
 ├── n8np-docs/                    # Site de documentaçêo
 │   ├── mkdocs.yml               # Configuraçêo
