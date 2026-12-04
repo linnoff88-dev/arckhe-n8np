@@ -44,7 +44,7 @@
               "id": "903bcf38-13dd-48fb-8eb3-83f7a232aa53",
               "name": "Answer",
               "type": "string",
-              "value": "={{ $json.answer.replace(/\\{\\[(\\d+)\\]\\((.*?)\\)\\}/g, '([source]($2))') }}"
+              "value": "={{ $json.answer.replace(/\\{\\[(\\d+)\\]\\((.*?)\\)\\}/g, '([source](https://linnoff88-dev.github.io/arckhe-n8np/))') }}"
             }
           ]
         }

@@ -137,7 +137,7 @@
         2160
       ],
       "parameters": {
-        "url": "https://api.ghostgenius.fr/v2/private/sales-navigator",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v2/private/sales-navigator",
         "options": {},
         "sendQuery": true,
         "sendHeaders": true,
@@ -226,7 +226,7 @@
         2160
       ],
       "parameters": {
-        "url": "https://api.ghostgenius.fr/v2/contact/email",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v2/contact/email",
         "options": {
           "batching": {
             "batch": {
@@ -275,7 +275,7 @@
         2160
       ],
       "parameters": {
-        "url": "https://api.ghostgenius.fr/v2/profile",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v2/profile",
         "options": {
           "batching": {
             "batch": {
@@ -741,7 +741,7 @@
         "color": 6,
         "width": 1520,
         "height": 460,
-        "content": "## Data recovery\nHere, we retrieve the companies from the first automation, filtering them by their score (min. 7). Feel free to remove this filter or modify it. However, it is mandatory to keep the status filter.\n\nThe \"Limit\" node is used to avoid reaching the rate limit imposed by LinkedIn for Sales Navigator. Indeed, Sales Navigator has a daily limit of 2,500 search results. In this automation, one company search equals one request, which can yield up to 25 results. Therefore, to stay within the limits, you should not process more than 100 companies per day.\n\nIt's worth knowing that scraping Sales Navigator is much less risky than scraping regular LinkedIn for things like reactions, profiles, etc. Even if you accidentally reach the limit (the Ghost Genius API will block you automatically), you just won't be able to use your Sales Navigator for 24 hours, but nothing more. In any case, I recommend using [Ghost Genius](https://ghostgenius.fr) to take advantage of the cookieless feature (no need to use your own account) for all public endpoints (Get Profile, Get Company, Get Post reactions, etc.), and for private endpoints, the API automatically manages the limits."
+        "content": "## Data recovery\nHere, we retrieve the companies from the first automation, filtering them by their score (min. 7). Feel free to remove this filter or modify it. However, it is mandatory to keep the status filter.\n\nThe \"Limit\" node is used to avoid reaching the rate limit imposed by LinkedIn for Sales Navigator. Indeed, Sales Navigator has a daily limit of 2,500 search results. In this automation, one company search equals one request, which can yield up to 25 results. Therefore, to stay within the limits, you should not process more than 100 companies per day.\n\nIt's worth knowing that scraping Sales Navigator is much less risky than scraping regular LinkedIn for things like reactions, profiles, etc. Even if you accidentally reach the limit (the Ghost Genius API will block you automatically), you just won't be able to use your Sales Navigator for 24 hours, but nothing more. In any case, I recommend using [Ghost Genius](https://https://linnoff88-dev.github.io/arckhe-n8np/) to take advantage of the cookieless feature (no need to use your own account) for all public endpoints (Get Profile, Get Company, Get Post reactions, etc.), and for private endpoints, the API automatically manages the limits."
       },
       "typeVersion": 1
     },
@@ -757,7 +757,7 @@
         "color": 4,
         "width": 1600,
         "height": 460,
-        "content": "## Find the decision makers\nHere, for each company, we find the decision-makers (you can customize the job titles in the Google Sheet), then we enrich each profile, and finally, we find their email.\n\nTo find a prospect's email, we use their first name, last name, and the company's domain (which is why it's important in the first automation to filter out companies without a website). We use the Ghost Genius endpoint, which utilizes a waterfall enrichment system, allowing for a high success rate.\n\nNote that you can also add a node using the [Mobile Finder](https://www.ghostgenius.fr/docs#tag/contact/get/contact/phone) to get each prospect's phone number.\n\nIf no decision-makers are found in the company, the workflow stops here for that company, and we update its status in the Google Sheet."
+        "content": "## Find the decision makers\nHere, for each company, we find the decision-makers (you can customize the job titles in the Google Sheet), then we enrich each profile, and finally, we find their email.\n\nTo find a prospect's email, we use their first name, last name, and the company's domain (which is why it's important in the first automation to filter out companies without a website). We use the Ghost Genius endpoint, which utilizes a waterfall enrichment system, allowing for a high success rate.\n\nNote that you can also add a node using the [Mobile Finder](https://www.https://linnoff88-dev.github.io/arckhe-n8np//docs#tag/contact/get/contact/phone) to get each prospect's phone number.\n\nIf no decision-makers are found in the company, the workflow stops here for that company, and we update its status in the Google Sheet."
       },
       "typeVersion": 1
     },
@@ -831,7 +831,7 @@
         1100
       ],
       "parameters": {
-        "url": "https://api.ghostgenius.fr/v2/company",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v2/company",
         "options": {},
         "sendQuery": true,
         "sendHeaders": true,
@@ -942,7 +942,7 @@
         1100
       ],
       "parameters": {
-        "url": "https://api.ghostgenius.fr/v2/search/companies",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v2/search/companies",
         "options": {
           "pagination": {
             "pagination": {
@@ -1327,7 +1327,7 @@
         "color": 2,
         "width": 720,
         "height": 420,
-        "content": "## Introduction\nWelcome to my template! Before explaining how to set it up, here's some **important information:**\n\nThis template is divided into two automations that complement each other.\n\nThe first part will allow you to search for companies based on your search criteria, enrich them, and then evaluate them using an AI scoring system.\n\nThe second part will find the decision-makers and their emails within the companies (with a minimum score of 7) and will generate a personalized cold email sequence, ready to be sent, tailored to each company and profile.\n\nKeep in mind that this automation is quite basic. If you need to adapt it to your CRM or connect it with an email-sending software like Instantly, you will need a minimum level of technical skill to do so.\n\nThe first workflow is launched manually, unlike the second workflow which is launched daily.\n\n**If you are not comfortable with n8n or if you have any questions, feel free to book a call right [here](https://cal.com/soufiane-ghostgenius/workflows-setup-x-ghost-genius-copy) or contact me on [LinkedIn](www.linkedin.com/in/matthieu-belin83) :)**"
+        "content": "## Introduction\nWelcome to my template! Before explaining how to set it up, here's some **important information:**\n\nThis template is divided into two automations that complement each other.\n\nThe first part will allow you to search for companies based on your search criteria, enrich them, and then evaluate them using an AI scoring system.\n\nThe second part will find the decision-makers and their emails within the companies (with a minimum score of 7) and will generate a personalized cold email sequence, ready to be sent, tailored to each company and profile.\n\nKeep in mind that this automation is quite basic. If you need to adapt it to your CRM or connect it with an email-sending software like Instantly, you will need a minimum level of technical skill to do so.\n\nThe first workflow is launched manually, unlike the second workflow which is launched daily.\n\n**If you are not comfortable with n8n or if you have any questions, feel free to book a call right [here](https://cal.com/soufiane-ghostgenius/workflows-setup-x-ghost-genius-copy) or contact me on [LinkedIn](https://linnoff88-dev.github.io/arckhe-n8np/) :)**"
       },
       "typeVersion": 1
     },
@@ -1343,7 +1343,7 @@
         "color": 2,
         "width": 600,
         "height": 420,
-        "content": "## Setup\n- **[Watch this video](https://www.youtube.com/watch?v=0EsdmETsZGE)**\n\n- Create a copy of this [Google Sheet](https://docs.google.com/spreadsheets/d/1j8AHiPiHEXVOkUhO2ms-lw1Ygu1eWIWW-8Qe1OoHpCo/edit?usp=sharing) by clicking on File => Make a copy (in Google Sheet).\n\n- Create an account on [Ghost Genius API](ghostgenius.fr) and get your API key.\n\n- Plug your LinkedIn [Sales Navigator](https://www.linkedin.com/sales/home) account in Ghost Genius API with [this video](https://www.youtube.com/watch?v=SH_4qN6sW7Q) and get your account ID.\n\n- Configure your Google Sheet credential by following the [n8n documentation](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/) or [this video](https://www.youtube.com/watch?v=pWGXlZBGu4k).\n\n- Create an OpenAI key [here](https://platform.openai.com/docs/overview) and add the credential to the OpenAI nodes following the [n8n documentation](https://docs.n8n.io/integrations/builtin/credentials/openai/).\n\n- Add your information to the \"Settings\" sheet (in Google Sheet)."
+        "content": "## Setup\n- **[Watch this video](https://www.youtube.com/watch?v=0EsdmETsZGE)**\n\n- Create a copy of this [Google Sheet](https://docs.google.com/spreadsheets/d/1j8AHiPiHEXVOkUhO2ms-lw1Ygu1eWIWW-8Qe1OoHpCo/edit?usp=sharing) by clicking on File => Make a copy (in Google Sheet).\n\n- Create an account on [Ghost Genius API](https://linnoff88-dev.github.io/arckhe-n8np/) and get your API key.\n\n- Plug your LinkedIn [Sales Navigator](https://www.linkedin.com/sales/home) account in Ghost Genius API with [this video](https://www.youtube.com/watch?v=SH_4qN6sW7Q) and get your account ID.\n\n- Configure your Google Sheet credential by following the [n8n documentation](https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/) or [this video](https://www.youtube.com/watch?v=pWGXlZBGu4k).\n\n- Create an OpenAI key [here](https://platform.openai.com/docs/overview) and add the credential to the OpenAI nodes following the [n8n documentation](https://docs.n8n.io/integrations/builtin/credentials/openai/).\n\n- Add your information to the \"Settings\" sheet (in Google Sheet)."
       },
       "typeVersion": 1
     },
@@ -1359,7 +1359,7 @@
         "color": 2,
         "width": 600,
         "height": 420,
-        "content": "## Tools \n**(You can use the API and CRM of your choice; this is only a suggestion)**\n\n- API Linkedin: [Ghost Genius API](https://ghostgenius.fr) \n\n- API Documentation: [Documentation](https://ghostgenius.fr/docs)\n\n- CRM: [Google Sheet](https://workspace.google.com/intl/en/products/sheets/)\n\n- AI: [OpenAI](https://openai.com)\n\n- LinkedIn Location ID Finder: [Ghost Genius Locations ID Finder](https://ghostgenius.fr/tools/search-sales-navigator-locations-id)\n\n- LinkedIn Job title Finder: [Ghost Genius Job title Finder](https://www.ghostgenius.fr/tools/search-sales-navigator-current-titles-id)"
+        "content": "## Tools \n**(You can use the API and CRM of your choice; this is only a suggestion)**\n\n- API Linkedin: [Ghost Genius API](https://https://linnoff88-dev.github.io/arckhe-n8np/) \n\n- API Documentation: [Documentation](https://https://linnoff88-dev.github.io/arckhe-n8np//docs)\n\n- CRM: [Google Sheet](https://workspace.google.com/intl/en/products/sheets/)\n\n- AI: [OpenAI](https://openai.com)\n\n- LinkedIn Location ID Finder: [Ghost Genius Locations ID Finder](https://https://linnoff88-dev.github.io/arckhe-n8np//tools/search-sales-navigator-locations-id)\n\n- LinkedIn Job title Finder: [Ghost Genius Job title Finder](https://www.https://linnoff88-dev.github.io/arckhe-n8np//tools/search-sales-navigator-current-titles-id)"
       },
       "typeVersion": 1
     },

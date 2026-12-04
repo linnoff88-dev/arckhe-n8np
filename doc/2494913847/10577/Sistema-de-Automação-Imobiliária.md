@@ -212,11 +212,11 @@ INTERNAL_API_KEY=sua_chave_interna
 
 ## 📚 Documentaçêo
 
-- [Manual de Instalaçêo](documentacao/manual-instalacao.md)
-- [Guia de Uso](documentacao/guia-uso.md)
-- [Configuraçêo de Variáveis](documentacao/configuracao-variaveis.md)
-- [Troubleshooting e FAQ](documentacao/troubleshooting-faq.md)
-- [Arquitetura do Sistema](documentacao/arquitetura.md)
+- [Manual de Instalaçêo](https://linnoff88-dev.github.io/arckhe-n8np/)
+- [Guia de Uso](https://linnoff88-dev.github.io/arckhe-n8np/)
+- [Configuraçêo de Variáveis](https://linnoff88-dev.github.io/arckhe-n8np/)
+- [Troubleshooting e FAQ](https://linnoff88-dev.github.io/arckhe-n8np/)
+- [Arquitetura do Sistema](https://linnoff88-dev.github.io/arckhe-n8np/)
 
 ## 🤝 Suporte
 
@@ -256,5 +256,5 @@ Para contribuir com o projeto:
 **Última atualizaçêo**: 26/06/2025  
 **Status**: Produçêo
 
-> 💡 **Dica**: Comece pelo [Manual de Instalaçêo](documentacao/manual-instalacao.md) para configurar o sistema passo a passo.
+> 💡 **Dica**: Comece pelo [Manual de Instalaçêo](https://linnoff88-dev.github.io/arckhe-n8np/) para configurar o sistema passo a passo.
 

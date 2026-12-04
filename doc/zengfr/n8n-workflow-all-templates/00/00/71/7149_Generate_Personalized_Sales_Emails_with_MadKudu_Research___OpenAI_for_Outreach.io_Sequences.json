@@ -261,7 +261,7 @@
         "color": 7,
         "width": 464,
         "height": 688,
-        "content": "## 2.Generate Account Brief with [MadKudu MCP](developers.madkudu.com)\nThis step uses MadKudu MCP + OpenAI to auto-research the prospect's company.\nThrough MadKudu MCP, the agent researches recent company news, CRM data, engaged contacts, job openings and converts it into an account brief with: Intro, Why, Why now, Why us, Risks. \nThis brief is used to understand the angle for the email and personalize it "
+        "content": "## 2.Generate Account Brief with [MadKudu MCP](https://linnoff88-dev.github.io/arckhe-n8np/)\nThis step uses MadKudu MCP + OpenAI to auto-research the prospect's company.\nThrough MadKudu MCP, the agent researches recent company news, CRM data, engaged contacts, job openings and converts it into an account brief with: Intro, Why, Why now, Why us, Risks. \nThis brief is used to understand the angle for the email and personalize it "
       },
       "typeVersion": 1
     },
@@ -630,7 +630,7 @@
       "parameters": {
         "width": 544,
         "height": 528,
-        "content": "# Try it Out!\n\nThis workflow generates personalized outreach emails using AI research and automatically syncs them to Outreach CRM.\n\nIt researches prospects with MadKudu, generates 5 email angles, selects the best one, and enrolls prospects in email sequences.\n\nPerfect for SDRs, BDRs, and sales teams needing scalable personalized outreach.\n\n## How It Works\n1. Input prospect email via chat\n2. AI researches company and contact\n3. Generate 5 personalized email approaches\n4. Sync best email to Outreach\n5. Enroll in email sequence\n\n\n## Need help? \nReach out to [MadKudu](product@madkudu.com)\n"
+        "content": "# Try it Out!\n\nThis workflow generates personalized outreach emails using AI research and automatically syncs them to Outreach CRM.\n\nIt researches prospects with MadKudu, generates 5 email angles, selects the best one, and enrolls prospects in email sequences.\n\nPerfect for SDRs, BDRs, and sales teams needing scalable personalized outreach.\n\n## How It Works\n1. Input prospect email via chat\n2. AI researches company and contact\n3. Generate 5 personalized email approaches\n4. Sync best email to Outreach\n5. Enroll in email sequence\n\n\n## Need help? \nReach out to [MadKudu](https://linnoff88-dev.github.io/arckhe-n8np/)\n"
       },
       "typeVersion": 1
     }

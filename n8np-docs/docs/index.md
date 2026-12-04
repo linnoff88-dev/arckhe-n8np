@@ -43,7 +43,7 @@ Agentes inteligentes com LLMs (GPT-4, Claude, etc), RAG pipelines, chatbots e si
 - RAG Workflow vs RAG Agent
 - Voice Email Agent
 
-### 🔄 [Automações](workflows/automations.md)
+### 🔄 [Automações](https://linnoff88-dev.github.io/arckhe-n8np/)
 Workflows para automatizar processos empresariais e tarefas repetitivas.
 
 **Destaques:**
@@ -52,7 +52,7 @@ Workflows para automatizar processos empresariais e tarefas repetitivas.
 - Invoice Processing
 - WhatsApp Agent
 
-### 🛠️ [Integrações](workflows/integrations.md)
+### 🛠️ [Integrações](https://linnoff88-dev.github.io/arckhe-n8np/)
 Conectores e integrações com serviços populares.
 
 **Disponíveis:**
@@ -93,7 +93,7 @@ Conectores e integrações com serviços populares.
 
     Workflow que gera músicas com PiAPI e envia para Google Drive automaticamente.
 
-    [Ver workflow →](topicos/2851.md)
+    [Ver workflow →](https://linnoff88-dev.github.io/arckhe-n8np/)
 
 ## 🌟 Comece Agora
 

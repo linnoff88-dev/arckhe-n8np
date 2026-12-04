@@ -375,7 +375,7 @@
       "parameters": {
         "options": {
           "encoding": "utf8",
-          "fileName": "={{ $json[\"Final Report\"].match(/Headline:\\s*[\"“](.*?)[\"”]/i)?.[1] }}.txt"
+          "fileName": "={{ $json[\"Final Report\"].match(/Headline:\\s*[\"“](https://linnoff88-dev.github.io/arckhe-n8np/)[\"”]/i)?.[1] }}.txt"
         },
         "operation": "toText",
         "sourceProperty": "Final Report"

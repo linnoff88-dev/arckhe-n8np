@@ -35,7 +35,7 @@
         780
       ],
       "parameters": {
-        "url": "https://api.ghostgenius.fr/v2/company",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v2/company",
         "options": {
           "batching": {
             "batch": {
@@ -169,7 +169,7 @@
             },
             {
               "id": "f1d02f1a-8115-4e0c-a5ec-59bf5b54263b",
-              "name": "Location (find it on : https://www.ghostgenius.fr/tools/search-sales-navigator-locations-id)",
+              "name": "Location (find it on : https://www.https://linnoff88-dev.github.io/arckhe-n8np//tools/search-sales-navigator-locations-id)",
               "type": "string",
               "value": "103644278"
             },
@@ -205,7 +205,7 @@
         780
       ],
       "parameters": {
-        "url": "https://api.ghostgenius.fr/v2/search/companies",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v2/search/companies",
         "options": {
           "pagination": {
             "pagination": {
@@ -552,7 +552,7 @@
       "parameters": {
         "width": 600,
         "height": 380,
-        "content": "## Setup\n- Create an account on [Ghost Genius API](ghostgenius.fr) and get your API key.\n\n- Configure the Search Companies and Get Company Info modules by creating a \"Header Auth\" credential:\n**Name: \"Authorization\"**\n**Value: \"Bearer YOUR_TOKEN_HERE\"**\n\n- Create a copy of this [Google Sheet](https://docs.google.com/spreadsheets/d/1LfhqpyjimLjyQcmWY8mUr6YtNBcifiOVLIhAJGV9jiM/edit?usp=sharing) by clicking on File => Make a copy (in Google Sheet).\n\n- Configure your Google Sheet credential by following the n8n documentation.\n\n- Create an OpenAI key [here](https://platform.openai.com/docs/overview) and add the credential to the \"AI Company Scoring\" node following the n8n documentation.\n\n- Add your information to the \"Set Variables\" node."
+        "content": "## Setup\n- Create an account on [Ghost Genius API](https://linnoff88-dev.github.io/arckhe-n8np/) and get your API key.\n\n- Configure the Search Companies and Get Company Info modules by creating a \"Header Auth\" credential:\n**Name: \"Authorization\"**\n**Value: \"Bearer YOUR_TOKEN_HERE\"**\n\n- Create a copy of this [Google Sheet](https://docs.google.com/spreadsheets/d/1LfhqpyjimLjyQcmWY8mUr6YtNBcifiOVLIhAJGV9jiM/edit?usp=sharing) by clicking on File => Make a copy (in Google Sheet).\n\n- Configure your Google Sheet credential by following the n8n documentation.\n\n- Create an OpenAI key [here](https://platform.openai.com/docs/overview) and add the credential to the \"AI Company Scoring\" node following the n8n documentation.\n\n- Add your information to the \"Set Variables\" node."
       },
       "typeVersion": 1
     },
@@ -567,7 +567,7 @@
       "parameters": {
         "width": 600,
         "height": 380,
-        "content": "## Tools \n**(You can use the API and CRM of your choice; this is only a suggestion)**\n\n- API Linkedin : [Ghost Genius API](https://ghostgenius.fr) \n\n- API Documentation : [Documentation](https://ghostgenius.fr/docs)\n\n- CRM : [Google Sheet](https://workspace.google.com/intl/en/products/sheets/)\n\n- AI : [OpenAI](https://openai.com)\n\n- LinkedIn Location ID Finder : [Ghost Genius Locations ID Finder](https://ghostgenius.fr/tools/search-sales-navigator-locations-id)"
+        "content": "## Tools \n**(You can use the API and CRM of your choice; this is only a suggestion)**\n\n- API Linkedin : [Ghost Genius API](https://https://linnoff88-dev.github.io/arckhe-n8np/) \n\n- API Documentation : [Documentation](https://https://linnoff88-dev.github.io/arckhe-n8np//docs)\n\n- CRM : [Google Sheet](https://workspace.google.com/intl/en/products/sheets/)\n\n- AI : [OpenAI](https://openai.com)\n\n- LinkedIn Location ID Finder : [Ghost Genius Locations ID Finder](https://https://linnoff88-dev.github.io/arckhe-n8np//tools/search-sales-navigator-locations-id)"
       },
       "typeVersion": 1
     },

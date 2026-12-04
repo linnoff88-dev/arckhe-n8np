@@ -303,7 +303,7 @@
       "parameters": {
         "width": 200,
         "height": 400,
-        "content": "## 5. Scrape and extract text from each URL\n\n🚨 Add your [Firecrawl API key](firecrawl.dev) here"
+        "content": "## 5. Scrape and extract text from each URL\n\n🚨 Add your [Firecrawl API key](https://linnoff88-dev.github.io/arckhe-n8np/) here"
       },
       "typeVersion": 1
     },
@@ -316,7 +316,7 @@
         300
       ],
       "parameters": {
-        "url": "https://api.firecrawl.dev/v1/scrape",
+        "url": "https://api.https://linnoff88-dev.github.io/arckhe-n8np//v1/scrape",
         "method": "POST",
         "options": {},
         "sendBody": true,

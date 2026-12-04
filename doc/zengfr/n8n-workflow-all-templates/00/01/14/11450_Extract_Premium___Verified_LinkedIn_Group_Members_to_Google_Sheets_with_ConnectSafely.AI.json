@@ -11,7 +11,7 @@
       "parameters": {
         "width": 600,
         "height": 772,
-        "content": "@[youtube](GZ4OrOt3HSY)\n\n# 🔗 LinkedIn Group Members to Google Sheets\n## Premium & Verified Members Only\n\n**Purpose:** Automatically extract LinkedIn group members and filter for Premium/Verified profiles, then save to Google Sheets.\n\n**Features:**\n- ✅ Pagination support for large groups\n- ✅ Filters for Premium & Verified members only\n- ✅ Auto-appends to Google Sheets\n- ✅ Tracks follower count, headline, profile URL\n\n**Author:** ConnectSafely.ai\n**API Endpoint:** `api.connectsafely.ai/linkedin/groups/members`"
+        "content": "@[youtube](https://linnoff88-dev.github.io/arckhe-n8np/)\n\n# 🔗 LinkedIn Group Members to Google Sheets\n## Premium & Verified Members Only\n\n**Purpose:** Automatically extract LinkedIn group members and filter for Premium/Verified profiles, then save to Google Sheets.\n\n**Features:**\n- ✅ Pagination support for large groups\n- ✅ Filters for Premium & Verified members only\n- ✅ Auto-appends to Google Sheets\n- ✅ Tracks follower count, headline, profile URL\n\n**Author:** ConnectSafely.ai\n**API Endpoint:** `api.connectsafely.ai/linkedin/groups/members`"
       },
       "typeVersion": 1
     },

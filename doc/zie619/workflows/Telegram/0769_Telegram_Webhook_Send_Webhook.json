@@ -43,7 +43,7 @@
           "value": "LCT4zHJr8LcjM6a7",
           "cachedResultName": "Trading Agent"
         },
-        "description": "Call this tool to get an analysis of a requested stock. The URL that is output from this tool must be returned in markdown format. For example, ![](url)\n\nIt'll be obligatory to pass ticker and chart style. Both can be specified by user. If chart style is not specified by user, use \"candle\" as default. Possible options for style: [bar, candle, line, area, heikinAshi, hollowCandle, baseline, hiLo, column]",
+        "description": "Call this tool to get an analysis of a requested stock. The URL that is output from this tool must be returned in markdown format. For example, ![](https://linnoff88-dev.github.io/arckhe-n8np/)\n\nIt'll be obligatory to pass ticker and chart style. Both can be specified by user. If chart style is not specified by user, use \"candle\" as default. Possible options for style: [bar, candle, line, area, heikinAshi, hollowCandle, baseline, hiLo, column]",
         "workflowInputs": {
           "value": {
             "ticker": "={{ $fromAI(\"ticker\") }}",
@@ -203,7 +203,7 @@
         960
       ],
       "parameters": {
-        "url": "{{ $env.BASE_URL }}",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "{{ $env.BASE_URL }}",
         "options": {}
       },
       "typeVersion": 4.2,
@@ -218,7 +218,7 @@
         960
       ],
       "parameters": {
-        "url": "{{ $env.API_BASE_URL }}",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "{{ $env.API_BASE_URL }}",
         "method": "POST",
         "options": {
           "response": {
@@ -261,7 +261,7 @@
       ],
       "webhookId": "a42b988a-cd3a-4cf0-8975-7a38c8b510ba",
       "parameters": {
-        "file": "={{ $('Get Chart URL').item.json.url }}",
+        "file": "={{ $('Get Chart URL').item.json.https://linnoff88-dev.github.io/arckhe-n8np/ }}",
         "chatId": "335458847",
         "operation": "sendPhoto",
         "additionalFields": {}
@@ -643,7 +643,7 @@
         1420
       ],
       "parameters": {
-        "url": "{{ $env.WEBHOOK_URL }}",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "{{ $env.WEBHOOK_URL }}",
         "method": "POST",
         "options": {},
         "sendBody": true,

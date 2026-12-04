@@ -37,7 +37,7 @@
     {
       "parameters": {
         "name": "getChart",
-        "description": "Call this tool to get an analysis of a requested stock. The URL that is output from this tool must be returned in markdown format. For example, ![](url)",
+        "description": "Call this tool to get an analysis of a requested stock. The URL that is output from this tool must be returned in markdown format. For example, ![](https://linnoff88-dev.github.io/arckhe-n8np/)",
         "workflowId": {
           "__rl": true,
           "value": "Z0tvocbfCmqgEWDS",
@@ -226,7 +226,7 @@
     },
     {
       "parameters": {
-        "url": "={{ $json.url }}",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "={{ $json.https://linnoff88-dev.github.io/arckhe-n8np/ }}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequest",
@@ -241,7 +241,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.chart-img.com/v2/tradingview/advanced-chart/storage",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://api.chart-img.com/v2/tradingview/advanced-chart/storage",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -302,7 +302,7 @@
       "parameters": {
         "operation": "sendPhoto",
         "chatId": "YOUR CHAT ID",
-        "file": "={{ $('Get Chart URL').item.json.url }}",
+        "file": "={{ $('Get Chart URL').item.json.https://linnoff88-dev.github.io/arckhe-n8np/ }}",
         "additionalFields": {}
       },
       "type": "n8n-nodes-base.telegram",

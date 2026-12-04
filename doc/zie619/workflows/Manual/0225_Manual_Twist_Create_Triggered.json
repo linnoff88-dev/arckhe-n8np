@@ -68,7 +68,7 @@
         260
       ],
       "parameters": {
-        "content": "=Hey [Harshil](twist-mention://475370)!\nYou have been added to the {{$node[\"Twist\"].json[\"name\"]}} channel.\nClick on the button below to quickly navigate to the documentation website.",
+        "content": "=Hey [Harshil](https://linnoff88-dev.github.io/arckhe-n8np/)!\nYou have been added to the {{$node[\"Twist\"].json[\"name\"]}} channel.\nClick on the button below to quickly navigate to the documentation website.",
         "workspaceId": 150329,
         "conversationId": 989141,
         "additionalFields": {

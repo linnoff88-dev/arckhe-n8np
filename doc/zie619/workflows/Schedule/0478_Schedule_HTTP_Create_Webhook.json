@@ -324,7 +324,7 @@
         720
       ],
       "parameters": {
-        "sendTo": "n8n.ninja@gmail.com",
+        "sendTo": "https://linnoff88-dev.github.io/arckhe-n8np/@gmail.com",
         "message": "=<h3>Price reduction alert for {{ $('Format Product').item.json[\"name\"] }}</h3>\n\n<p>New price {{ $('Format Product').item.json[\"price\"] }} CHF is bellow {{ $('List Products').item.json[\"price_alert\"] }} CHF</p>\n\nView product: {{ $('List Products').item.json[\"link\"] }}\n\n\n",
         "options": {},
         "subject": "=⚠️ Price Reduction: {{ $('Format Product').item.json.name }}\n"
@@ -529,7 +529,7 @@
         "color": 7,
         "width": 202.64787116404852,
         "height": 85.79488430601403,
-        "content": "### Crafted by the\n## [🥷 n8n.ninja](n8n.ninja)"
+        "content": "### Crafted by the\n## [🥷 https://linnoff88-dev.github.io/arckhe-n8np/](https://linnoff88-dev.github.io/arckhe-n8np/)"
       },
       "typeVersion": 1,
       "notes": "This stickyNote node performs automated tasks as part of the workflow."

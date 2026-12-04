@@ -278,7 +278,7 @@
         736
       ],
       "parameters": {
-        "jsCode": "/* /trans 用フォーマッタ\n   出力イメージ:\n   【from @後藤】\\n(日本語原文...)\\n----------\\n(英語訳...)\n*/\nconst ctx = $node['Parse Slash Payload'].json;\nconst llm = $json;\n\nlet output = llm.text || llm.output || '';\n\n// [Original] と [Translation] を分離\nlet original = '';\nlet translation = '';\nconst match = output.match(/\\[Original\\]([\\s\\S]*?)\\[Translation\\]([\\s\\S]*)/i);\nif (match) {\n  original = match[1].trim();\n  translation = match[2].trim();\n} else {\n  translation = output.trim();\n}\n\nconst fromUser = ctx.user_id ? `<@${ctx.user_id}>` : (ctx.user_name || 'someone');\nconst finalMessage = `【from ${fromUser}】\\n${original}\\n----------\\n${translation}`;\n\nreturn [{\n  json: {\n    response_url: ctx.response_url,\n    message: finalMessage\n  }\n}];"
+        "jsCode": "/* /trans 用フォーマッタ\n   出力イメージ:\n   【from @後藤】\\n(日本語原文...)\\n----------\\n(英語訳...)\n*/\nconst ctx = $node['Parse Slash Payload'].json;\nconst llm = $json;\n\nlet output = llm.text || llm.output || '';\n\n// [Original] と [Translation] を分離\nlet original = '';\nlet translation = '';\nconst match = output.match(/\\[Original\\](https://linnoff88-dev.github.io/arckhe-n8np/)\\[Translation\\](https://linnoff88-dev.github.io/arckhe-n8np/)/i);\nif (match) {\n  original = match[1].trim();\n  translation = match[2].trim();\n} else {\n  translation = output.trim();\n}\n\nconst fromUser = ctx.user_id ? `<@${ctx.user_id}>` : (ctx.user_name || 'someone');\nconst finalMessage = `【from ${fromUser}】\\n${original}\\n----------\\n${translation}`;\n\nreturn [{\n  json: {\n    response_url: ctx.response_url,\n    message: finalMessage\n  }\n}];"
       },
       "typeVersion": 2
     },
@@ -291,7 +291,7 @@
         896
       ],
       "parameters": {
-        "jsCode": "/* @trans 用フォーマッタ\n   訳文だけ返す（スレッド）\n*/\nconst ctx = $node['Parse Mention Event'].json;\nconst llm = $json;\n\nlet output = llm.text || llm.output || '';\noutput = output\n  .replace(/\\[Original\\][\\s\\S]*?\\[Translation\\]/i, '')\n  .replace(/\\[Translation\\]/i, '')\n  .trim();\n\nreturn [{\n  json: {\n    channel: ctx.channel,\n    thread_ts: String(ctx.thread_ts),\n    text: output\n  }\n}];"
+        "jsCode": "/* @trans 用フォーマッタ\n   訳文だけ返す（スレッド）\n*/\nconst ctx = $node['Parse Mention Event'].json;\nconst llm = $json;\n\nlet output = llm.text || llm.output || '';\noutput = output\n  .replace(/\\[Original\\]https://linnoff88-dev.github.io/arckhe-n8np/\\[Translation\\]/i, '')\n  .replace(/\\[Translation\\]/i, '')\n  .trim();\n\nreturn [{\n  json: {\n    channel: ctx.channel,\n    thread_ts: String(ctx.thread_ts),\n    text: output\n  }\n}];"
       },
       "typeVersion": 2
     },
@@ -304,7 +304,7 @@
         1056
       ],
       "parameters": {
-        "jsCode": "/* reaction 用フォーマッタ\n   訳文だけ返す（スレッド）\n*/\nconst ctx = $node['Prep Reaction Translation Input'].json;\nconst llm = $json;\n\nlet output = llm.text || llm.output || '';\noutput = output\n  .replace(/\\[Original\\][\\s\\S]*?\\[Translation\\]/i, '')\n  .replace(/\\[Translation\\]/i, '')\n  .trim();\n\nreturn [{\n  json: {\n    channel: ctx.channel,\n    thread_ts: String(ctx.thread_ts),\n    text: output\n  }\n}];"
+        "jsCode": "/* reaction 用フォーマッタ\n   訳文だけ返す（スレッド）\n*/\nconst ctx = $node['Prep Reaction Translation Input'].json;\nconst llm = $json;\n\nlet output = llm.text || llm.output || '';\noutput = output\n  .replace(/\\[Original\\]https://linnoff88-dev.github.io/arckhe-n8np/\\[Translation\\]/i, '')\n  .replace(/\\[Translation\\]/i, '')\n  .trim();\n\nreturn [{\n  json: {\n    channel: ctx.channel,\n    thread_ts: String(ctx.thread_ts),\n    text: output\n  }\n}];"
       },
       "typeVersion": 2
     },

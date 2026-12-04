@@ -100,7 +100,7 @@
         224
       ],
       "parameters": {
-        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://techcrunch.com/category/artificial-intelligence/feed/",
         "options": {},
         "toolDescription": "Đọc thông tin và phản hồi"
       },
@@ -147,7 +147,7 @@
         -96
       ],
       "parameters": {
-        "url": "https://bot-api.zapps.me/bot4098162168140649135:kpeRzGwiPiQVxdEUmOtuaonCymJSfKsHbAjunNngdatxKzCQFYCUOQFBXbEVmrsl/sendChatAction",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://bot-api.zapps.me/bot4098162168140649135:kpeRzGwiPiQVxdEUmOtuaonCymJSfKsHbAjunNngdatxKzCQFYCUOQFBXbEVmrsl/sendChatAction",
         "method": "POST",
         "options": {},
         "sendBody": true,
@@ -175,7 +175,7 @@
         176
       ],
       "parameters": {
-        "url": "https://bot-api.zapps.me/bot[BOT_TOKEN]/deleteWebhook",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://bot-api.zapps.me/bot[BOT_TOKEN]/deleteWebhook",
         "method": "POST",
         "options": {},
         "sendBody": true,
@@ -196,14 +196,14 @@
         176
       ],
       "parameters": {
-        "url": "https://bot-api.zapps.me/bot[BOT_TOKEN]//setWebhook",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://bot-api.zapps.me/bot[BOT_TOKEN]//setWebhook",
         "method": "POST",
         "options": {},
         "sendBody": true,
         "bodyParameters": {
           "parameters": [
             {
-              "name": "url",
+              "name": "https://linnoff88-dev.github.io/arckhe-n8np/",
               "value": "[your-webhook]"
             },
             {
@@ -275,7 +275,7 @@
         -16
       ],
       "parameters": {
-        "jsCode": "const MAX_LEN = 2000;\n\n// ---- 0) Lấy text từ AI Agent ----\nlet text = $input.first().json.output.message.trim();\nif (!text) return [];\n\n// ---- 1) Chuẩn hoá: bỏ Markdown & HTML ----\n// Bỏ code block ```\ntext = text.replace(/```[\\s\\S]*?```/g, '');\n// Inline code `\ntext = text.replace(/`([^`]+)`/g, '$1');\n// Bold, italic, underline, strike\ntext = text.replace(/(\\*{1,2}|_{1,2}|~~)(.*?)\\1/g, '$2');\n// Header #, blockquote >\ntext = text.replace(/^\\s{0,3}#{1,6}\\s+/gm, '');\ntext = text.replace(/^\\s{0,3}>\\s?/gm, '');\n// Link [text](url) -> text\ntext = text.replace(/\\[([^\\]]+)\\]\\(([^)]+)\\)/g, '$1');\n// Image ![alt](url) -> alt\ntext = text.replace(/!\\[([^\\]]*)\\]\\([^)]+\\)/g, '$1');\n// Xoá HTML tag\ntext = text.replace(/<[^>]+>/g, '');\n\n// Giữ bullet list: *, +, - -> -\ntext = text.replace(/^\\s*[\\*\\+]\\s+/gm, '- ');\n\n// Chuẩn hoá xuống dòng\ntext = text.replace(/\\r\\n?/g, '\\n');\ntext = text.replace(/[ \\t]+\\n/g, '\\n');\ntext = text.replace(/\\n{3,}/g, '\\n\\n').trim();\n\n// ---- 2) Hàm cắt thông minh ----\nfunction splitSmart(input, maxLen) {\n  const chunks = [];\n  let remaining = input;\n\n  while (remaining && chunks.length < 10) {\n    if (remaining.length <= maxLen) {\n      chunks.push(remaining.trim());\n      break;\n    }\n\n    // Ưu tiên cắt ở newline gần maxLen\n    let idx = remaining.lastIndexOf('\\n', maxLen);\n    if (idx < maxLen * 0.6) {\n      // Thử cắt ở dấu câu\n      const look = remaining.slice(0, Math.min(remaining.length, maxLen + 200));\n      const punct = Math.max(\n        look.lastIndexOf('. '),\n        look.lastIndexOf('! '),\n        look.lastIndexOf('? ')\n      );\n      if (punct > 0) idx = punct + 1;\n    }\n    if (idx < maxLen * 0.6) {\n      // Thử cắt ở khoảng trắng\n      const ws = remaining.lastIndexOf(' ', maxLen);\n      idx = ws > 0 ? ws : maxLen;\n    }\n\n    chunks.push(remaining.slice(0, idx).trim());\n    remaining = remaining.slice(idx).trim();\n  }\n\n  return chunks;\n}\n\n// ---- 3) Xuất kết quả ----\nconst chunks = splitSmart(text, MAX_LEN);\nreturn chunks.map(c => ({ json: { text: c } }));\n"
+        "jsCode": "const MAX_LEN = 2000;\n\n// ---- 0) Lấy text từ AI Agent ----\nlet text = $input.first().json.output.message.trim();\nif (!text) return [];\n\n// ---- 1) Chuẩn hoá: bỏ Markdown & HTML ----\n// Bỏ code block ```\ntext = text.replace(/```[\\s\\S]*?```/g, '');\n// Inline code `\ntext = text.replace(/`([^`]+)`/g, '$1');\n// Bold, italic, underline, strike\ntext = text.replace(/(\\*{1,2}|_{1,2}|~~)(.*?)\\1/g, '$2');\n// Header #, blockquote >\ntext = text.replace(/^\\s{0,3}#{1,6}\\s+/gm, '');\ntext = text.replace(/^\\s{0,3}>\\s?/gm, '');\n// Link [text](https://linnoff88-dev.github.io/arckhe-n8np/) -> text\ntext = text.replace(/\\[([^\\]]+)\\]\\(([^)]+)\\)/g, '$1');\n// Image ![alt](https://linnoff88-dev.github.io/arckhe-n8np/) -> alt\ntext = text.replace(/!\\[([^\\]]*)\\]\\([^)]+\\)/g, '$1');\n// Xoá HTML tag\ntext = text.replace(/<[^>]+>/g, '');\n\n// Giữ bullet list: *, +, - -> -\ntext = text.replace(/^\\s*[\\*\\+]\\s+/gm, '- ');\n\n// Chuẩn hoá xuống dòng\ntext = text.replace(/\\r\\n?/g, '\\n');\ntext = text.replace(/[ \\t]+\\n/g, '\\n');\ntext = text.replace(/\\n{3,}/g, '\\n\\n').trim();\n\n// ---- 2) Hàm cắt thông minh ----\nfunction splitSmart(input, maxLen) {\n  const chunks = [];\n  let remaining = input;\n\n  while (remaining && chunks.length < 10) {\n    if (remaining.length <= maxLen) {\n      chunks.push(remaining.trim());\n      break;\n    }\n\n    // Ưu tiên cắt ở newline gần maxLen\n    let idx = remaining.lastIndexOf('\\n', maxLen);\n    if (idx < maxLen * 0.6) {\n      // Thử cắt ở dấu câu\n      const look = remaining.slice(0, Math.min(remaining.length, maxLen + 200));\n      const punct = Math.max(\n        look.lastIndexOf('. '),\n        look.lastIndexOf('! '),\n        look.lastIndexOf('? ')\n      );\n      if (punct > 0) idx = punct + 1;\n    }\n    if (idx < maxLen * 0.6) {\n      // Thử cắt ở khoảng trắng\n      const ws = remaining.lastIndexOf(' ', maxLen);\n      idx = ws > 0 ? ws : maxLen;\n    }\n\n    chunks.push(remaining.slice(0, idx).trim());\n    remaining = remaining.slice(idx).trim();\n  }\n\n  return chunks;\n}\n\n// ---- 3) Xuất kết quả ----\nconst chunks = splitSmart(text, MAX_LEN);\nreturn chunks.map(c => ({ json: { text: c } }));\n"
       },
       "typeVersion": 2
     },
@@ -288,7 +288,7 @@
         -16
       ],
       "parameters": {
-        "url": "https://bot-api.zapps.me/bot[BOT_TOKEN]/sendMessage",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://bot-api.zapps.me/bot[BOT_TOKEN]/sendMessage",
         "method": "POST",
         "options": {},
         "sendBody": true,
@@ -316,7 +316,7 @@
         -16
       ],
       "parameters": {
-        "url": "https://bot-api.zapps.me/bot[BOT_TOKEN]/sendSticker",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://bot-api.zapps.me/bot[BOT_TOKEN]/sendSticker",
         "method": "POST",
         "options": {},
         "sendBody": true,

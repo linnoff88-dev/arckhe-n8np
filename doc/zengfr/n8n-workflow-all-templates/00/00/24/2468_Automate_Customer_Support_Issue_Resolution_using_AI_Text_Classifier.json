@@ -221,7 +221,7 @@
         -741
       ],
       "parameters": {
-        "comment": "=[~accountid:{{ $('Get Issue Metadata').item.json.reporter_accountId }}]\n\nWe think the issue is resolved so we're autoclosing it. If you've been satisified with our service, please leave us a 5 start review here: [link](link/to/review_site)\n\nPlease feel free to create another ticket if you need further assistance.\n(this is an automated message)",
+        "comment": "=[~accountid:{{ $('Get Issue Metadata').item.json.reporter_accountId }}]\n\nWe think the issue is resolved so we're autoclosing it. If you've been satisified with our service, please leave us a 5 start review here: [link](https://linnoff88-dev.github.io/arckhe-n8np/)\n\nPlease feel free to create another ticket if you need further assistance.\n(this is an automated message)",
         "options": {},
         "issueKey": "={{ $('Get Issue Metadata').item.json.key }}",
         "resource": "issueComment"

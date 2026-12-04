@@ -442,7 +442,7 @@
         432
       ],
       "parameters": {
-        "jsCode": "return items.map(item => {\n  let fullImageUrl = null;\n  if (item.json.body) {\n    const imgMatch = item.json.body.match(/<img[^>]+(?:data-original-height=\"\\d+\"[^>]*|data-original-width=\"\\d+\"[^>]*)*src=[\"'](.*?)[\"']/i);\n    if (imgMatch && imgMatch[1]) {\n      fullImageUrl = imgMatch[1].replace(/=w\\d+-h\\d+/, ''); // Simplified regex for clarity\n    }\n  }\n  item.json.imageUrl = fullImageUrl || null;\n  console.log('Extracted full image URL:', item.json.imageUrl);\n  return item;\n});"
+        "jsCode": "return items.map(item => {\n  let fullImageUrl = null;\n  if (item.json.body) {\n    const imgMatch = item.json.body.match(/<img[^>]+(?:data-original-height=\"\\d+\"[^>]*|data-original-width=\"\\d+\"[^>]*)*src=[\"'](https://linnoff88-dev.github.io/arckhe-n8np/)[\"']/i);\n    if (imgMatch && imgMatch[1]) {\n      fullImageUrl = imgMatch[1].replace(/=w\\d+-h\\d+/, ''); // Simplified regex for clarity\n    }\n  }\n  item.json.imageUrl = fullImageUrl || null;\n  console.log('Extracted full image URL:', item.json.imageUrl);\n  return item;\n});"
       },
       "typeVersion": 2
     },

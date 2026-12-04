@@ -2,9 +2,9 @@
 
 # 🚀 N8Np - Biblioteca de Workflows n8n & AI Agents
 
-[![MkDocs](https://img.shields.io/badge/docs-mkdocs-blue)](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/)
+[![MkDocs](https://img.shields.io/badge/docs-mkdocs-blue)](https://linnoff88-dev.github.io/arckhe-n8np/)
 [![Material for MkDocs](https://img.shields.io/badge/theme-material-00C7B7)](https://squidfunk.github.io/mkdocs-material/)
-[![Workflows](https://img.shields.io/badge/workflows-532-success)](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/workflows/)
+[![Workflows](https://img.shields.io/badge/workflows-532-success)](https://linnoff88-dev.github.io/arckhe-n8np/workflows/)
 [![License](https://img.shields.io/badge/license-Community-orange)](LICENSE)
 
 > Biblioteca completa de workflows n8n, AI agents e automações da comunidade N8Np
@@ -19,7 +19,7 @@
 
 ## 🌐 Acesse o Site
 
-👉 **[https://linnoff88-dev.github.io/arckhe-n8np/N8Np/](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/)**
+👉 **[https://linnoff88-dev.github.io/arckhe-n8np/](https://linnoff88-dev.github.io/arckhe-n8np/)**
 
 Site de documentação completo com:
 - 🔍 Busca inteligente
@@ -30,7 +30,7 @@ Site de documentação completo com:
 
 ## 🎯 Categorias
 
-### 🤖 [AI Agents](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/workflows/ai-agents/)
+### 🤖 [AI Agents](https://linnoff88-dev.github.io/arckhe-n8np/workflows/ai-agents/)
 Agentes inteligentes com LLMs (GPT-4, Claude, etc), RAG pipelines, chatbots e sistemas HITL
 
 **Destaques:**
@@ -39,7 +39,7 @@ Agentes inteligentes com LLMs (GPT-4, Claude, etc), RAG pipelines, chatbots e si
 - RAG Workflow vs RAG Agent
 - Voice Email Agent
 
-### 🔄 [Automações](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/workflows/automations/)
+### 🔄 [Automações](https://linnoff88-dev.github.io/arckhe-n8np/workflows/automations/)
 Workflows para automatizar processos empresariais
 
 **Destaques:**
@@ -48,7 +48,7 @@ Workflows para automatizar processos empresariais
 - Invoice Processing
 - WhatsApp Agent
 
-### 🛠️ [Integrações](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/workflows/integrations/)
+### 🛠️ [Integrações](https://linnoff88-dev.github.io/arckhe-n8np/workflows/integrations/)
 Conectores com serviços populares
 
 **Disponíveis:**
@@ -57,13 +57,13 @@ Conectores com serviços populares
 - OpenAI, Perplexity
 - Airtable, Firecrawl, Apify
 
-### 📚 [Curso Completo](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/curso/)
+### 📚 [Curso Completo](https://linnoff88-dev.github.io/arckhe-n8np/curso/)
 "The Ultimate n8n Course" com 23 lições progressivas
 
 ## 🚀 Como Usar
 
 ### Acessar Online
-Visite: [https://linnoff88-dev.github.io/arckhe-n8np/N8Np/](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/)
+Visite: [https://linnoff88-dev.github.io/arckhe-n8np/](https://linnoff88-dev.github.io/arckhe-n8np/)
 
 ### Rodar Localmente
 ```bash
@@ -158,7 +158,7 @@ Workflow que gera músicas com PiAPI e envia para Google Drive automaticamente.
 ## 📞 Comunidade
 
 - 💬 [Telegram](https://t.me/n8np) - Comunidade N8Np
-- 🌐 [Site](https://linnoff88-dev.github.io/arckhe-n8np/N8Np/) - Documentação oficial
+- 🌐 [Site](https://linnoff88-dev.github.io/arckhe-n8np/) - Documentação oficial
 - 📧 Email: linnoff88-dev@gmail.com
 
 ## 📄 License
@@ -173,7 +173,7 @@ Conteúdo compartilhado pela comunidade N8Np para uso educacional.
 </p>
 
 <p align="center">
-  <a href="https://linnoff88-dev.github.io/arckhe-n8np/N8Np/">🌐 Visite o Site</a> •
-  <a href="https://linnoff88-dev.github.io/arckhe-n8np/N8Np/workflows/">📁 Ver Workflows</a> •
-  <a href="https://linnoff88-dev.github.io/arckhe-n8np/N8Np/curso/">📚 Fazer Curso</a>
+  <a href="https://linnoff88-dev.github.io/arckhe-n8np/">🌐 Visite o Site</a> •
+  <a href="https://linnoff88-dev.github.io/arckhe-n8np/workflows/">📁 Ver Workflows</a> •
+  <a href="https://linnoff88-dev.github.io/arckhe-n8np/curso/">📚 Fazer Curso</a>
 </p>

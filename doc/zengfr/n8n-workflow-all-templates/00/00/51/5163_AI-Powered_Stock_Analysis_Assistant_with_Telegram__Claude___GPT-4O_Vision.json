@@ -26,7 +26,7 @@
           "value": "gKbTaYYXbDqlQySQ",
           "cachedResultName": "hgray_analyst_helper"
         },
-        "description": "Call this tool to get an analysis of a requested stock. The URL that is output from this tool must be returned in markdown format. For example, ![](url)",
+        "description": "Call this tool to get an analysis of a requested stock. The URL that is output from this tool must be returned in markdown format. For example, ![](https://linnoff88-dev.github.io/arckhe-n8np/)",
         "workflowInputs": {
           "value": {},
           "schema": [],
@@ -309,7 +309,7 @@
         900
       ],
       "parameters": {
-        "url": "={{ $json.url }}",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "={{ $json.https://linnoff88-dev.github.io/arckhe-n8np/ }}",
         "options": {}
       },
       "typeVersion": 4.2
@@ -324,7 +324,7 @@
       ],
       "webhookId": "1550885a-9ac2-4c0e-887a-da7b3e466509",
       "parameters": {
-        "file": "={{ $('Get Chart1').item.json.url }}",
+        "file": "={{ $('Get Chart1').item.json.https://linnoff88-dev.github.io/arckhe-n8np/ }}",
         "chatId": "7107208579",
         "operation": "sendPhoto",
         "additionalFields": {}
@@ -363,7 +363,7 @@
         900
       ],
       "parameters": {
-        "url": "https://api.chart-img.com/v2/tradingview/advanced-chart/storage",
+        "https://linnoff88-dev.github.io/arckhe-n8np/": "https://api.chart-img.com/v2/tradingview/advanced-chart/storage",
         "method": "POST",
         "options": {
           "response": {

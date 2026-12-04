@@ -303,7 +303,7 @@
       "parameters": {
         "width": 886,
         "height": 515,
-        "content": "## 4. Save message with the \"business\" label (or a label you choose) into a specific [InfraNodus](https://infranodus.com) knowledge graph\n\n### You can access the graph any time to have a general overview of the business offers you receive and generate some interesting ideas from them.\n\n🚨 The name of the graph is provided in the `name` field. It can be accessed any time if you log in via [infranodus.com/your_user_name/graph_name/edit](infranodus.com/your_user_name/graph_name/edit)\n\nBy default, we build a text knowledge graph (without the emails on the graph). If you prefer to build just a social knowledge graph (with the emails), go to the node's Settings and copy the data in the `Notes` field to the `contextSettings` "
+        "content": "## 4. Save message with the \"business\" label (or a label you choose) into a specific [InfraNodus](https://infranodus.com) knowledge graph\n\n### You can access the graph any time to have a general overview of the business offers you receive and generate some interesting ideas from them.\n\n🚨 The name of the graph is provided in the `name` field. It can be accessed any time if you log in via [https://linnoff88-dev.github.io/arckhe-n8np/](https://linnoff88-dev.github.io/arckhe-n8np/)\n\nBy default, we build a text knowledge graph (without the emails on the graph). If you prefer to build just a social knowledge graph (with the emails), go to the node's Settings and copy the data in the `Notes` field to the `contextSettings` "
       },
       "typeVersion": 1
     },
@@ -383,7 +383,7 @@
       "parameters": {
         "width": 686,
         "height": 515,
-        "content": "## Optional: 5. Generate an interesting insight question based on the graph, after that message is received.\n\n### After the new message is saved, query the graph to generate an interesting insight question based on all the previously saved information. \n\n🚨 Make sure to specify the correct graph name as in Step 4 in this step, in the `name` field. \n\n🚨 You can also replace the `requestMode` with `idea`, in which case you receive not a question, but an idea.\n\nYou can also do it manually using the Analytics > Content Gaps panel in the graph itself: [infranodus.com/your_user_name/graph_name/edit](infranodus.com/your_user_name/graph_name/edit)"
+        "content": "## Optional: 5. Generate an interesting insight question based on the graph, after that message is received.\n\n### After the new message is saved, query the graph to generate an interesting insight question based on all the previously saved information. \n\n🚨 Make sure to specify the correct graph name as in Step 4 in this step, in the `name` field. \n\n🚨 You can also replace the `requestMode` with `idea`, in which case you receive not a question, but an idea.\n\nYou can also do it manually using the Analytics > Content Gaps panel in the graph itself: [https://linnoff88-dev.github.io/arckhe-n8np/](https://linnoff88-dev.github.io/arckhe-n8np/)"
       },
       "typeVersion": 1
     },

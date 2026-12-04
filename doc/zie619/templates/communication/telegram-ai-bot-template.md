@@ -49,7 +49,7 @@ A complete Telegram bot template that integrates with OpenAI to provide intellig
 
  
 
-  - Create a bot via [@BotFather](<https://t.me/botfathe>r)
+  - Create a bot via [@BotFather](https://linnoff88-dev.github.io/arckhe-n8np/)
 
    - Save your bot token securely
 
@@ -59,7 +59,7 @@ A complete Telegram bot template that integrates with OpenAI to provide intellig
 
  
 
-  - Get your API key from [OpenAI Platform](<https://platform.openai.com>/)
+  - Get your API key from [OpenAI Platform](https://linnoff88-dev.github.io/arckhe-n8np/)
 
    - Ensure you have sufficient credits
 

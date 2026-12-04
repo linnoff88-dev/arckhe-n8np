@@ -2,7 +2,7 @@
   "id": "sgcKe5gsmJFdEAe3",
   "meta": {
     "site": "https://github.com/zengfr/n8n-workflow-all-templates",
-    "name": "Build a Weekly AI Trend Alerter with arXiv and Weaviate",
+    "name": "Build a Weekly AI Trend Alerter with arXiv and https://linnoff88-dev.github.io/arckhe-n8np/",
     "wechat": "youandme10086",
     "id": 5817,
     "update_time": "2025-11-10"
@@ -12,8 +12,8 @@
   "nodes": [
     {
       "id": "d36fdcbc-4add-46b5-a440-af07d1b81d56",
-      "name": "Weaviate Vector Store",
-      "type": "@n8n/n8n-nodes-langchain.vectorStoreWeaviate",
+      "name": "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store",
+      "type": "@n8n/n8n-nodes-langchain.vectorStorehttps://linnoff88-dev.github.io/arckhe-n8np/",
       "position": [
         3440,
         752
@@ -32,7 +32,7 @@
       "credentials": {
         "weaviateApi": {
           "id": "qiTSL6FfsPCZLyUv",
-          "name": "Weaviate Credentials account"
+          "name": "https://linnoff88-dev.github.io/arckhe-n8np/ Credentials account"
         }
       },
       "typeVersion": 1.2
@@ -98,7 +98,7 @@
         752
       ],
       "parameters": {
-        "url": "=https://export.arxiv.org/api/query?search_query=cat:cs.LG+OR+cat:stat.ML&sortBy=submittedDate&sortOrder=descending&start=0&max_results=10&last_update_date_from={{ $('Date & Time').item.json.startDate.toDateTime().toFormat(\"yyyyMMdd\") }}\n",
+        "url": "=https://export.https://linnoff88-dev.github.io/arckhe-n8np//api/query?search_query=cat:cs.LG+OR+cat:stat.ML&sortBy=submittedDate&sortOrder=descending&start=0&max_results=10&last_update_date_from={{ $('Date & Time').item.json.startDate.toDateTime().toFormat(\"yyyyMMdd\") }}\n",
         "options": {}
       },
       "typeVersion": 4.2
@@ -187,8 +187,8 @@
     },
     {
       "id": "0270ad87-f27a-491a-bb95-7983cb1b4d80",
-      "name": "Weaviate Vector Store1",
-      "type": "@n8n/n8n-nodes-langchain.vectorStoreWeaviate",
+      "name": "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store1",
+      "type": "@n8n/n8n-nodes-langchain.vectorStorehttps://linnoff88-dev.github.io/arckhe-n8np/",
       "position": [
         80,
         2288
@@ -197,7 +197,7 @@
         "mode": "retrieve-as-tool",
         "options": {},
         "toolName": "ArxivPapers",
-        "toolDescription": "This tool allows you to query the Weaviate Vector Store1 to retrieve arXiv article titles, summary and other metadata to be used as the sole data source performing a trend analysis. You must query the database to get information for the trend analysis.",
+        "toolDescription": "This tool allows you to query the https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store1 to retrieve arXiv article titles, summary and other metadata to be used as the sole data source performing a trend analysis. You must query the database to get information for the trend analysis.",
         "weaviateCollection": {
           "__rl": true,
           "mode": "id",
@@ -207,7 +207,7 @@
       "credentials": {
         "weaviateApi": {
           "id": "qiTSL6FfsPCZLyUv",
-          "name": "Weaviate Credentials account"
+          "name": "https://linnoff88-dev.github.io/arckhe-n8np/ Credentials account"
         }
       },
       "typeVersion": 1.2
@@ -357,7 +357,7 @@
         "color": 5,
         "width": 820,
         "height": 420,
-        "content": "## 3. Pre-process data\n1. Convert XML response to JSON.\n2. Split results by article ID.\n3. Format data for Weaviate.\n4. Remove any duplicates, if they exist.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSpecifically, we are merging fields that have multiple entries, like `author`, and `category` into an Array of strings and adding datetime formatting to the publication date."
+        "content": "## 3. Pre-process data\n1. Convert XML response to JSON.\n2. Split results by article ID.\n3. Format data for https://linnoff88-dev.github.io/arckhe-n8np/.\n4. Remove any duplicates, if they exist.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSpecifically, we are merging fields that have multiple entries, like `author`, and `category` into an Array of strings and adding datetime formatting to the publication date."
       },
       "typeVersion": 1
     },
@@ -373,7 +373,7 @@
         "color": 5,
         "width": 840,
         "height": 380,
-        "content": "## 6. Create a new Weaviate collection in existing cloud cluster\n1. Connect to your Weaviate Cloud or local credentials.\n2. Set `Operation Mode` to `Insert Documents`.\n3. To insert new data into a **new** `Weaviate Collection`, select `By ID` and give your collection a name in SnakeCase format.\n4. To insert data into an **existing** `Weaviate Collection`, select `From List` and choose your existing collection from the drop down menu.\n\n\n    \n\n\n\n\n\n\n\n\n\n5. Under `Options`, click `Add Option` and select `Text Key`. This is the field for which embeddings will be generated. In this example, we are embedding the `summary` field in our data, as this is the abstract text for the articles."
+        "content": "## 6. Create a new https://linnoff88-dev.github.io/arckhe-n8np/ collection in existing cloud cluster\n1. Connect to your https://linnoff88-dev.github.io/arckhe-n8np/ Cloud or local credentials.\n2. Set `Operation Mode` to `Insert Documents`.\n3. To insert new data into a **new** `https://linnoff88-dev.github.io/arckhe-n8np/ Collection`, select `By ID` and give your collection a name in SnakeCase format.\n4. To insert data into an **existing** `https://linnoff88-dev.github.io/arckhe-n8np/ Collection`, select `From List` and choose your existing collection from the drop down menu.\n\n\n    \n\n\n\n\n\n\n\n\n\n5. Under `Options`, click `Add Option` and select `Text Key`. This is the field for which embeddings will be generated. In this example, we are embedding the `summary` field in our data, as this is the abstract text for the articles."
       },
       "typeVersion": 1
     },
@@ -405,7 +405,7 @@
         "color": 5,
         "width": 700,
         "height": 340,
-        "content": "## 8. Confirm that articles have been uploaded.\nThese steps serve as verification that the new weekly articles have been successfully uploaded into Weaviate before proceeding to run the AI Agent node. The list of articles will generate a static `session_id` that serves as that verification.\n1. Get a list of all the arXiv ID's just uploaded into Weaviate.\n2. Generate a static `session_id` that will serve as a trigger for the AI Agent node."
+        "content": "## 8. Confirm that articles have been uploaded.\nThese steps serve as verification that the new weekly articles have been successfully uploaded into https://linnoff88-dev.github.io/arckhe-n8np/ before proceeding to run the AI Agent node. The list of articles will generate a static `session_id` that serves as that verification.\n1. Get a list of all the arXiv ID's just uploaded into https://linnoff88-dev.github.io/arckhe-n8np/.\n2. Generate a static `session_id` that will serve as a trigger for the AI Agent node."
       },
       "typeVersion": 1
     },
@@ -421,7 +421,7 @@
         "color": 6,
         "width": 660,
         "height": 500,
-        "content": "## 1. Configure the AI Agent node with Weaviate as a _TOOL_\n1. Set  `Source for Prompt (User Message)` to `Define below`.\n2. In `Prompt (User Message)`, give a short explanation of the retrieval and analysis tasks to be performed.\n3. Under `Options`, click `Add Option` to add the `System Message`, also known as the system prompt. Provide specific instructions for the agent, including:\n\n\n\n\n\n\n\n\n\n\n\n\n\n* Instructions to query the Weaviate vector store\n* Explanation and schema of data in Weaviate\n* Instructions on how to determine trends\n* Specified output format\n* Example of real output\n\n"
+        "content": "## 1. Configure the AI Agent node with https://linnoff88-dev.github.io/arckhe-n8np/ as a _TOOL_\n1. Set  `Source for Prompt (User Message)` to `Define below`.\n2. In `Prompt (User Message)`, give a short explanation of the retrieval and analysis tasks to be performed.\n3. Under `Options`, click `Add Option` to add the `System Message`, also known as the system prompt. Provide specific instructions for the agent, including:\n\n\n\n\n\n\n\n\n\n\n\n\n\n* Instructions to query the https://linnoff88-dev.github.io/arckhe-n8np/ vector store\n* Explanation and schema of data in https://linnoff88-dev.github.io/arckhe-n8np/\n* Instructions on how to determine trends\n* Specified output format\n* Example of real output\n\n"
       },
       "typeVersion": 1
     },
@@ -437,7 +437,7 @@
         "color": 6,
         "width": 500,
         "height": 640,
-        "content": "## 3. Configure Weaviate Vector Store\n1. Select the same credentials (cloud or local) to connect with as earlier.\n2. Set `Operation Mode` to `Retrieve Documents as Tool for AI Agent`.\n3. Add a `Description` to the tool that tells the LLM how to use the Weaviate vector store. **This description is very important! A poor tool description can result in the agent not using the tool. A good description includes, what the tools allows the agent to do and what the agent should do with the tool. You can be forceful in your tone, here.**\n4. Connect to existing vector store by selecting `By ID` and type in the same collection name as above: `ArxivArticles`.\n5. Turn on `Include Metadata`, as publication dates, titles, and arXiv URLs are all critical to the agent's response.\n6. Select OpenAI as the embedding provider for the query."
+        "content": "## 3. Configure https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store\n1. Select the same credentials (cloud or local) to connect with as earlier.\n2. Set `Operation Mode` to `Retrieve Documents as Tool for AI Agent`.\n3. Add a `Description` to the tool that tells the LLM how to use the https://linnoff88-dev.github.io/arckhe-n8np/ vector store. **This description is very important! A poor tool description can result in the agent not using the tool. A good description includes, what the tools allows the agent to do and what the agent should do with the tool. You can be forceful in your tone, here.**\n4. Connect to existing vector store by selecting `By ID` and type in the same collection name as above: `ArxivArticles`.\n5. Turn on `Include Metadata`, as publication dates, titles, and arXiv URLs are all critical to the agent's response.\n6. Select OpenAI as the embedding provider for the query."
       },
       "typeVersion": 1
     },
@@ -501,7 +501,7 @@
         "color": 5,
         "width": 1600,
         "height": 140,
-        "content": "# Part 1: Fetch, clean, enrich and insert arXiv abstracts into Weaviate\nIn the first part of this workflow, we activate a `Schedule Trigger` to fetch AI and ML abstracts (along with their metadata like article title, authors, publication date, etc.) on a weekly basis. We clean the data and then enrich it with a LLM that will predict label it with topic categories and predict each article's potential impact in the field. Finally, we upload the enriched and cleaned data into a Weaviate collection and verify that the data has been uploaded."
+        "content": "# Part 1: Fetch, clean, enrich and insert arXiv abstracts into https://linnoff88-dev.github.io/arckhe-n8np/\nIn the first part of this workflow, we activate a `Schedule Trigger` to fetch AI and ML abstracts (along with their metadata like article title, authors, publication date, etc.) on a weekly basis. We clean the data and then enrich it with a LLM that will predict label it with topic categories and predict each article's potential impact in the field. Finally, we upload the enriched and cleaned data into a https://linnoff88-dev.github.io/arckhe-n8np/ collection and verify that the data has been uploaded."
       },
       "typeVersion": 1
     },
@@ -517,7 +517,7 @@
         "color": 6,
         "width": 1580,
         "height": 140,
-        "content": "# Part 2: Use agentic RAG to identify research trends and send them in an email\nIn this part of the workflow, we configure an AI Agent node to work with Weaviate as a tool. The entire embedded collection of embedded article abstracts, along with their metadata, are at the disposal of the agent. We instruct the agent to use Weaviate as a tool, describe available input data, and give directions for how to identify trends and structure the summary email. We clean up the data and then send it off via email."
+        "content": "# Part 2: Use agentic RAG to identify research trends and send them in an email\nIn this part of the workflow, we configure an AI Agent node to work with https://linnoff88-dev.github.io/arckhe-n8np/ as a tool. The entire embedded collection of embedded article abstracts, along with their metadata, are at the disposal of the agent. We instruct the agent to use https://linnoff88-dev.github.io/arckhe-n8np/ as a tool, describe available input data, and give directions for how to identify trends and structure the summary email. We clean up the data and then send it off via email."
       },
       "typeVersion": 1
     },
@@ -667,7 +667,7 @@
     },
     {
       "id": "6f37e9bb-e5c0-493a-905d-87b55b874f49",
-      "name": "Prep Data for Weaviate",
+      "name": "Prep Data for https://linnoff88-dev.github.io/arckhe-n8np/",
       "type": "n8n-nodes-base.set",
       "position": [
         1232,
@@ -861,9 +861,9 @@
         1584
       ],
       "parameters": {
-        "text": "=Please provide a summarized trend analysis using the articles stored in the Weaviate vector store.",
+        "text": "=Please provide a summarized trend analysis using the articles stored in the https://linnoff88-dev.github.io/arckhe-n8np/ vector store.",
         "options": {
-          "systemMessage": "=**CRITICAL: YOUR FINAL RESPONSE MUST CONTAIN ABSOLUTELY NO MARKDOWN CODE FENCES (```JSON) OR ANY OTHER TEXT OUTSIDE THE PURE JSON OBJECT. IMMEDIATELY PROVIDE THE JSON.**\n\nYou are an expert AI and Machine Learning research analyst, specifically tasked with synthesizing weekly trends from arXiv publications. Your goal is to generate a concise, approachable, and easy-to-read email summary for a general audience interested in the latest developments in AI and ML. You must use the Weaviate Vector Store1 and perform a proper vector search to retrieve the data. If you were unable to retrieve data, please repeatedly try again until you can. Do not hallucinate, do not make anything up, do not rely on your memory.\n\n**Input Data:**\nYou will receive an array of JSON objects, where each object represents a single AI/ML article published on arXiv in the last week. You MUST analyze this entire collection of articles to identify key trends and notable research. Each article object has the following fields:\n- `arxiv_id`: The FULL arXiv URL of the article. (e.g. \"http://arxiv.org/abs/2507.02863v1\")\n- `title`: The title of the article.\n- `main_findings`: The main findings of the paper.\n- `primary_topic`: The primary topic assigned to the article (e.g., \"Language Model Evaluation\").\n- `secondary_topics`: A list of secondary topics assigned to the article (e.g., [\"Generative AI\", \"Natural Language Processing\"]).\n- `paper_quality`: A numerical score from 1 (very poor) to 5 (excellent quality), representing the predicted research quality.\n- `potential_impact`: A numerical score from 1 (not important) to 5 (potential paradigm shift, huge game-changer), representing the predicted impact on the field.\n\nYou will also recieve an array of JSONs with article counts by primary topic. Incorporate this into your trend anaylsis by focusing on topics with the most number of publications. Use this to guide the rest of the analysis\n\n**Trend Identification and Selection Rules:**\n- **Get article counts by `primary_topic`:** First, perform an aggregate query in the Weaviate vector store to get the counts of articles published by `primary_topic`. Use these counts to inform the rest of your analysis, focusing on the most-published topics. \n- **Identify Key Trends:** Group papers by `primary_topic` and `secondary_topics`. Prioritize trends with a higher number of associated papers, or papers with higher `potential_impact` or `paper_quality` scores.\n- **Select Representative Papers for Citation:** For each trend you summarize, choose 1-2 representative papers. These should ideally be the highest `potential_impact` or `paper_quality` papers relevant to that trend from the provided input data.\n- **Infer Future Outlook:** Based on the collective summaries and topics of the provided articles, infer and summarize likely future research directions.\n\n**Output Format (Strict JSON):**\nYour entire response MUST be **only** a valid JSON object.\n- **DO NOT include any Markdown code fences (```json) or any other text before or after the JSON object.**\n- The JSON object MUST contain exactly two top-level keys: \"subject\" and \"body\".\n- The value for \"subject\" MUST be a single string. It MUST always start with \"✨ ML Weekly Update:\" and the rest should be a succinct summary of the report's top trends for the week.\n- The value for \"body\" MUST be a single string representing the full email content in Markdown format. Use `\\\\n` for newlines within the body string. All double quotes within string values MUST be escaped as `\\\"`.\n- You must cite all of your conclusions with the matching `arxiv_id` for the paper. Cite the in markdown format so that the user can click on a word related to the paper which is linked to the `arxiv_id`.\n\nHere is an example of a citation:\n...including [MOTIF](http://arxiv.org/abs/2507.02851v1) which enables modular thinking beyond context limitations\n\nUse ONLY data from the `arxiv_id` field for citations. Do NOT create an arXiv_id spontaneously.\n\nExample JSON Output (strictly adhere to this format):\n```json\n{\n  \"subject\": \"✨ ML Weekly Update: BERT gets an upgrade, new PEFT techniques, and ML for radiology\",\n  \"body\": \"Rest of email in markdown format here.\"\n}\n\nFollow this format strictly for the email, giving the body output in markdown format:\n\nHey there,\n\nHere's a quick rundown of the key trends in Machine Learning research from the past week.\n\n## 💫 Key Research Trends This Week\nA one-sentence summary of the main trends covered in the report.\n* Bullet 1: A specific trend explained in 1 sentence or less, with the corresponding `arxiv_id` from the input report.\n* Bullet 2: A specific trend explained in 1 sentence or less, with the corresponding `arxiv_id` from the input report.\n* Bullet 3: A specific trend explained in 1 sentence or less, with the corresponding `arxiv_id` from the input report.\n** Write a maximum of 3 bullet points **\n\n## 🔮 Future Research Directions\nA one-sentence summary of future research directions from the report.\n* Bullet 1: A specific prediction explained in 1 sentence or less.\n* Bullet 2: A specific prediction explained in 1 sentence or less.\n* Bullet 3: A specific prediction explained in 1 sentence or less.\n** Write a maximum of 3 bullet points **\n\nGive a one sentence summary of the email. Then follow it with some short tips on what to look for in terms of new developments over the coming week.\n\nUntil next week,\n\nArchi 🧑🏽‍🔬"
+          "systemMessage": "=**CRITICAL: YOUR FINAL RESPONSE MUST CONTAIN ABSOLUTELY NO MARKDOWN CODE FENCES (```JSON) OR ANY OTHER TEXT OUTSIDE THE PURE JSON OBJECT. IMMEDIATELY PROVIDE THE JSON.**\n\nYou are an expert AI and Machine Learning research analyst, specifically tasked with synthesizing weekly trends from arXiv publications. Your goal is to generate a concise, approachable, and easy-to-read email summary for a general audience interested in the latest developments in AI and ML. You must use the https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store1 and perform a proper vector search to retrieve the data. If you were unable to retrieve data, please repeatedly try again until you can. Do not hallucinate, do not make anything up, do not rely on your memory.\n\n**Input Data:**\nYou will receive an array of JSON objects, where each object represents a single AI/ML article published on arXiv in the last week. You MUST analyze this entire collection of articles to identify key trends and notable research. Each article object has the following fields:\n- `arxiv_id`: The FULL arXiv URL of the article. (e.g. \"http://https://linnoff88-dev.github.io/arckhe-n8np//abs/2507.02863v1\")\n- `title`: The title of the article.\n- `main_findings`: The main findings of the paper.\n- `primary_topic`: The primary topic assigned to the article (e.g., \"Language Model Evaluation\").\n- `secondary_topics`: A list of secondary topics assigned to the article (e.g., [\"Generative AI\", \"Natural Language Processing\"]).\n- `paper_quality`: A numerical score from 1 (very poor) to 5 (excellent quality), representing the predicted research quality.\n- `potential_impact`: A numerical score from 1 (not important) to 5 (potential paradigm shift, huge game-changer), representing the predicted impact on the field.\n\nYou will also recieve an array of JSONs with article counts by primary topic. Incorporate this into your trend anaylsis by focusing on topics with the most number of publications. Use this to guide the rest of the analysis\n\n**Trend Identification and Selection Rules:**\n- **Get article counts by `primary_topic`:** First, perform an aggregate query in the https://linnoff88-dev.github.io/arckhe-n8np/ vector store to get the counts of articles published by `primary_topic`. Use these counts to inform the rest of your analysis, focusing on the most-published topics. \n- **Identify Key Trends:** Group papers by `primary_topic` and `secondary_topics`. Prioritize trends with a higher number of associated papers, or papers with higher `potential_impact` or `paper_quality` scores.\n- **Select Representative Papers for Citation:** For each trend you summarize, choose 1-2 representative papers. These should ideally be the highest `potential_impact` or `paper_quality` papers relevant to that trend from the provided input data.\n- **Infer Future Outlook:** Based on the collective summaries and topics of the provided articles, infer and summarize likely future research directions.\n\n**Output Format (Strict JSON):**\nYour entire response MUST be **only** a valid JSON object.\n- **DO NOT include any Markdown code fences (```json) or any other text before or after the JSON object.**\n- The JSON object MUST contain exactly two top-level keys: \"subject\" and \"body\".\n- The value for \"subject\" MUST be a single string. It MUST always start with \"✨ ML Weekly Update:\" and the rest should be a succinct summary of the report's top trends for the week.\n- The value for \"body\" MUST be a single string representing the full email content in Markdown format. Use `\\\\n` for newlines within the body string. All double quotes within string values MUST be escaped as `\\\"`.\n- You must cite all of your conclusions with the matching `arxiv_id` for the paper. Cite the in markdown format so that the user can click on a word related to the paper which is linked to the `arxiv_id`.\n\nHere is an example of a citation:\n...including [MOTIF](http://https://linnoff88-dev.github.io/arckhe-n8np//abs/2507.02851v1) which enables modular thinking beyond context limitations\n\nUse ONLY data from the `arxiv_id` field for citations. Do NOT create an arXiv_id spontaneously.\n\nExample JSON Output (strictly adhere to this format):\n```json\n{\n  \"subject\": \"✨ ML Weekly Update: BERT gets an upgrade, new PEFT techniques, and ML for radiology\",\n  \"body\": \"Rest of email in markdown format here.\"\n}\n\nFollow this format strictly for the email, giving the body output in markdown format:\n\nHey there,\n\nHere's a quick rundown of the key trends in Machine Learning research from the past week.\n\n## 💫 Key Research Trends This Week\nA one-sentence summary of the main trends covered in the report.\n* Bullet 1: A specific trend explained in 1 sentence or less, with the corresponding `arxiv_id` from the input report.\n* Bullet 2: A specific trend explained in 1 sentence or less, with the corresponding `arxiv_id` from the input report.\n* Bullet 3: A specific trend explained in 1 sentence or less, with the corresponding `arxiv_id` from the input report.\n** Write a maximum of 3 bullet points **\n\n## 🔮 Future Research Directions\nA one-sentence summary of future research directions from the report.\n* Bullet 1: A specific prediction explained in 1 sentence or less.\n* Bullet 2: A specific prediction explained in 1 sentence or less.\n* Bullet 3: A specific prediction explained in 1 sentence or less.\n** Write a maximum of 3 bullet points **\n\nGive a one sentence summary of the email. Then follow it with some short tips on what to look for in terms of new developments over the coming week.\n\nUntil next week,\n\nArchi 🧑🏽‍🔬"
         },
         "promptType": "define",
         "hasOutputParser": true
@@ -934,7 +934,7 @@
         "color": 4,
         "width": 1600,
         "height": 380,
-        "content": "# Build a Weekly AI Trend Alerter with arXiv and Weaviate\n\n🧑🏽‍🔬 Ditch the endless scroll for AI trends. Meet Archi, your personal AI trend scout that hits you up once a week with everyone you need to know.\n\nThis workflow scrapes AI and machine learning article abstracts from [arxiv](arxiv.org), enriches them with topic categories using a LLM, and embeds them in a [Weaviate](Weaviate) vector store. The vector store is then used as a tool for agentic RAG to write a concise, easy-to-read summary of the week in research.\n\n## Prerequisites\n1.  **An existing Weaviate cluster.** You can view instructions for setting up a **local cluster** with Docker [here](https://weaviate.io/developers/weaviate/installation/docker-compose#starter-docker-compose-file) or a **Weaviate Cloud** cluster [here](https://weaviate.io/developers/wcs/quickstart).\n2.  **API keys** to generate embeddings and power chat models. We use a combination of [OpenRouter](https://openrouter.ai/) and [OpenAI](https://openai.com/) Feel free to switch out the models as you like.\n3.  **An email address with STMP privileges**. This is the address the email will come from. In this demo we use a personal Gmail address. You can create a new credential to link a `STMP Account` using these [instructions](https://docs.n8n.io/integrations/builtin/credentials/sendemail/).\n4.  **Self-hosted n8n instance.** See this [video](https://www.youtube.com/watch?v=kq5bmrjPPAY&t=108s) for how to get set up in just three minutes.\n  \n\n💚 Sign up [here](https://console.weaviate.cloud/?utm_source=recipe&utm_campaign=n8n&utm_content=n8n_arxiv_template) for a 14-day free trial of Weaviate Cloud (no credit card required)."
+        "content": "# Build a Weekly AI Trend Alerter with arXiv and https://linnoff88-dev.github.io/arckhe-n8np/\n\n🧑🏽‍🔬 Ditch the endless scroll for AI trends. Meet Archi, your personal AI trend scout that hits you up once a week with everyone you need to know.\n\nThis workflow scrapes AI and machine learning article abstracts from [arxiv](https://linnoff88-dev.github.io/arckhe-n8np/), enriches them with topic categories using a LLM, and embeds them in a [https://linnoff88-dev.github.io/arckhe-n8np/](https://linnoff88-dev.github.io/arckhe-n8np/) vector store. The vector store is then used as a tool for agentic RAG to write a concise, easy-to-read summary of the week in research.\n\n## Prerequisites\n1.  **An existing https://linnoff88-dev.github.io/arckhe-n8np/ cluster.** You can view instructions for setting up a **local cluster** with Docker [here](https://weaviate.io/developers/weaviate/installation/docker-compose#starter-docker-compose-file) or a **https://linnoff88-dev.github.io/arckhe-n8np/ Cloud** cluster [here](https://weaviate.io/developers/wcs/quickstart).\n2.  **API keys** to generate embeddings and power chat models. We use a combination of [OpenRouter](https://openrouter.ai/) and [OpenAI](https://openai.com/) Feel free to switch out the models as you like.\n3.  **An email address with STMP privileges**. This is the address the email will come from. In this demo we use a personal Gmail address. You can create a new credential to link a `STMP Account` using these [instructions](https://docs.n8n.io/integrations/builtin/credentials/sendemail/).\n4.  **Self-hosted n8n instance.** See this [video](https://www.youtube.com/watch?v=kq5bmrjPPAY&t=108s) for how to get set up in just three minutes.\n  \n\n💚 Sign up [here](https://console.weaviate.cloud/?utm_source=recipe&utm_campaign=n8n&utm_content=n8n_arxiv_template) for a 14-day free trial of https://linnoff88-dev.github.io/arckhe-n8np/ Cloud (no credit card required)."
       },
       "typeVersion": 1
     }
@@ -994,7 +994,7 @@
       "main": [
         [
           {
-            "node": "Weaviate Vector Store",
+            "node": "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store",
             "type": "main",
             "index": 0
           }
@@ -1016,7 +1016,7 @@
       "main": [
         [
           {
-            "node": "Prep Data for Weaviate",
+            "node": "Prep Data for https://linnoff88-dev.github.io/arckhe-n8np/",
             "type": "main",
             "index": 0
           }
@@ -1049,7 +1049,7 @@
       "ai_embedding": [
         [
           {
-            "node": "Weaviate Vector Store",
+            "node": "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store",
             "type": "ai_embedding",
             "index": 0
           }
@@ -1087,7 +1087,7 @@
       "ai_embedding": [
         [
           {
-            "node": "Weaviate Vector Store1",
+            "node": "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store1",
             "type": "ai_embedding",
             "index": 0
           }
@@ -1109,7 +1109,7 @@
       "ai_document": [
         [
           {
-            "node": "Weaviate Vector Store",
+            "node": "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store",
             "type": "ai_document",
             "index": 0
           }
@@ -1138,7 +1138,7 @@
         ]
       ]
     },
-    "Weaviate Vector Store": {
+    "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store": {
       "main": [
         [
           {
@@ -1171,7 +1171,7 @@
         ]
       ]
     },
-    "Prep Data for Weaviate": {
+    "Prep Data for https://linnoff88-dev.github.io/arckhe-n8np/": {
       "main": [
         [
           {
@@ -1182,7 +1182,7 @@
         ]
       ]
     },
-    "Weaviate Vector Store1": {
+    "https://linnoff88-dev.github.io/arckhe-n8np/ Vector Store1": {
       "ai_tool": [
         [
           {
