@@ -128,7 +128,7 @@ Aqui estêo os **principais hacks e otimizações** usados no sistema apresentad
    * Exemplo:
 
      * Objeto: *glass kiwi*
-     * Prompt gera: corte hiper-realista, som do vidro, ângulo cARCKHÉtográfico, iluminaçêo suave.
+     * Prompt gera: corte hiper-realista, som do vidro, ângulo cinematográfico, iluminaçêo suave.
 
 2. **Reaproveitamento de ideias com lista rotativa**
 

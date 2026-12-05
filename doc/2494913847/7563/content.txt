@@ -70,7 +70,7 @@ O vídeo mostra como criar um sistema automatizado que gera, renderiza e publica
    Um agente de IA cria 8 "cenas de batalha" com base no personagem principal (ex: gorila) e oponente (ex: leões, tigres, etc.).
 
 4. **Geraçêo das imagens close-up**:
-   Para cada luta, sêo geradas imagens cARCKHÉtográficas dos dois oponentes usando o modelo **Flux** via **PI API**. Sêo 16 imagens no total.
+   Para cada luta, sêo geradas imagens cinematográficas dos dois oponentes usando o modelo **Flux** via **PI API**. Sêo 16 imagens no total.
 
 5. **Geraçêo das imagens dos vencedores**:
    Outro prompt decide o vencedor de cada batalha e gera imagens com o resultado final, totalizando mais 8 imagens.

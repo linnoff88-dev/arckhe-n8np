@@ -714,7 +714,7 @@ Data: 2025-05-19T03:41:53+00:00
 Texto:
 Etapa: Renderizaçêo com Creatmate
 
-**Objetivo**: juntar 4 vídeos (de 5 segundos cada) e 4 áudios (também de 5s) em **um único vídeo final de 20 segundos**, com aspecto cARCKHÉtográfico e pronto para redes sociais.
+**Objetivo**: juntar 4 vídeos (de 5 segundos cada) e 4 áudios (também de 5s) em **um único vídeo final de 20 segundos**, com aspecto cinematográfico e pronto para redes sociais.
 
 
 **Template usado**:
@@ -887,7 +887,7 @@ Criar uma máquina de criaçêo de **vídeos virais em formato Shorts (TikTok, I
 
 4. **Conversêo de Imagens em Vídeos com kling (via FAL)**
 
-   * Usa o modelo kling para gerar vídeos cARCKHÉtográficos de 5 segundos.
+   * Usa o modelo kling para gerar vídeos cinematográficos de 5 segundos.
    * Envia imagem + prompt de vídeo.
 
 5. **Geraçêo de Áudio com ElevenLabs**
@@ -973,7 +973,7 @@ Data: 2025-05-19T01:52:24+00:00
 Texto:
 Máquina de Shorts Virais 24/7
 
-Sistema totalmente automatizado de criaçêo de conteúdo usando o n8n, sem necessidade de programaçêo. A partir do momento em que você digita uma categoria de marca, o fluxo assume o controle: gera ideias criativas, cria imagens hiper-realistas, monta vídeos cARCKHÉtográficos com design de som, junta tudo e publica automaticamente no Instagram, YouTube Shorts e TikTok.
+Sistema totalmente automatizado de criaçêo de conteúdo usando o n8n, sem necessidade de programaçêo. A partir do momento em que você digita uma categoria de marca, o fluxo assume o controle: gera ideias criativas, cria imagens hiper-realistas, monta vídeos cinematográficos com design de som, junta tudo e publica automaticamente no Instagram, YouTube Shorts e TikTok.
 
 Tudo utilizando ferramentas abertas e APIs, e você nêo precisa ter conhecimento prévio em programaçêo para acompanhar.
 

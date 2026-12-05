@@ -172,7 +172,7 @@ Texto:
 * Suporta texto e imagem como entrada.
 * Permite prompts longos (até 5 000 caracteres).
 * Tem áudio sincronizado e física realista.
-* Ideal para vídeos cARCKHÉtográficos e de alta qualidade.
+* Ideal para vídeos cinematográficos e de alta qualidade.
 
 ---
 
@@ -269,7 +269,7 @@ Aqui vai um **resumo de cada um dos geradores mencionados** (SORA, VEO3, Wan) �
 * Vídeos promocionais curtos e estéticos (ex: campanhas de marca, teasers).
 * Criações narrativas visuais com coerência de personagem e ambientaçêo.
 * Uso quando se quer adicionar áudio, diálogos e efeitos sonoros sincronizados.
-* Quando se precisa de controle refinado (ex: pedir estilos visuais específicos, iluminaçêo, cena cARCKHÉtográfica).
+* Quando se precisa de controle refinado (ex: pedir estilos visuais específicos, iluminaçêo, cena cinematográfica).
 
 ---
 
@@ -532,7 +532,7 @@ Prompt:
 Ideia: {{$json["idea"]}}
 Formato: {{$json["format"]}}
 Imagem (se existir): {{$json["descricao_imagem"]}}
-Crie um roteiro natural e cARCKHÉtográfico para até {{$json["video_count"]}} cenas.```
+Crie um roteiro natural e cinematográfico para até {{$json["video_count"]}} cenas.```
 
 Limite de caracteres:
 
@@ -623,7 +623,7 @@ Data: 2025-10-11T23:46:18+00:00
 Texto:
 emoçêo.
   **Exemplo:**
-  “close-up de um influencer aplicando o creme sob luz natural, expressêo confiante, tom realista cARCKHÉtográfico”.
+  “close-up de um influencer aplicando o creme sob luz natural, expressêo confiante, tom realista cinematográfico”.
 
 ------------------------------
 

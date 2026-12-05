@@ -1,285 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>N8N Workflows - Mobile App</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+<!DOCTYPE html> <html lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
         }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            color: #333;
-        }
-        
-        .app-container {
-            max-width: 100%;
-            margin: 0 auto;
-            background: white;
-            min-height: 100vh;
-            box-shadow: 0 0 20px rgba(0,0,0,0.1);
-        }
-        
-        .header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 20px;
-            text-align: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        
-        .header h1 {
-            font-size: 24px;
-            margin-bottom: 5px;
-        }
-        
-        .header p {
-            opacity: 0.9;
-            font-size: 14px;
-        }
-        
-        .search-container {
-            padding: 20px;
-            background: #f8f9fa;
-            border-bottom: 1px solid #e9ecef;
-        }
-        
-        .search-box {
-            width: 100%;
-            padding: 15px;
-            border: 2px solid #e9ecef;
-            border-radius: 25px;
-            font-size: 16px;
-            outline: none;
-            transition: all 0.3s ease;
-        }
-        
-        .search-box:focus {
-            border-color: #667eea;
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
-        }
-        
-        .filters {
-            display: flex;
-            gap: 10px;
-            margin-top: 15px;
-            flex-wrap: wrap;
-        }
-        
-        .filter-btn {
-            padding: 8px 16px;
-            border: 1px solid #ddd;
-            background: white;
-            border-radius: 20px;
-            font-size: 14px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        
-        .filter-btn.active {
-            background: #667eea;
-            color: white;
-            border-color: #667eea;
-        }
-        
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-            padding: 20px;
-        }
-        
-        .stat-card {
-            background: white;
-            padding: 20px;
-            border-radius: 15px;
-            text-align: center;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        
-        .stat-number {
-            font-size: 28px;
-            font-weight: bold;
-            color: #667eea;
-            margin-bottom: 5px;
-        }
-        
-        .stat-label {
-            font-size: 14px;
-            color: #666;
-        }
-        
-        .workflows-list {
-            padding: 0 20px 20px;
-        }
-        
-        .workflow-card {
-            background: white;
-            margin-bottom: 15px;
-            border-radius: 15px;
-            padding: 20px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
-        }
-        
-        .workflow-card:hover {
-            transform: translateY(-2px);
-        }
-        
-        .workflow-title {
-            font-size: 18px;
-            font-weight: bold;
-            margin-bottom: 8px;
-            color: #333;
-        }
-        
-        .workflow-description {
-            color: #666;
-            font-size: 14px;
-            line-height: 1.5;
-            margin-bottom: 15px;
-        }
-        
-        .workflow-meta {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-bottom: 15px;
-        }
-        
-        .meta-tag {
-            background: #f8f9fa;
-            padding: 4px 8px;
-            border-radius: 12px;
-            font-size: 12px;
-            color: #666;
-        }
-        
-        .workflow-actions {
-            display: flex;
-            gap: 10px;
-        }
-        
-        .action-btn {
-            padding: 8px 16px;
-            border: none;
-            border-radius: 20px;
-            font-size: 14px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        
-        .btn-primary {
-            background: #667eea;
-            color: white;
-        }
-        
-        .btn-secondary {
-            background: #f8f9fa;
-            color: #666;
-        }
-        
-        .loading {
-            text-align: center;
-            padding: 40px;
-            color: #666;
-        }
-        
-        .error {
-            background: #fee;
-            color: #c33;
-            padding: 15px;
-            border-radius: 10px;
-            margin: 20px;
-            text-align: center;
-        }
-        
-        .fab {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            width: 60px;
-            height: 60px;
-            background: #667eea;
-            color: white;
-            border: none;
-            border-radius: 50%;
-            font-size: 24px;
-            cursor: pointer;
-            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
-            transition: all 0.3s ease;
-        }
-        
-        .fab:hover {
-            transform: scale(1.1);
-        }
-        
-        @media (max-width: 480px) {
-            .stats-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .filters {
-                justify-content: center;
-            }
-        }
-    </style>
-</head>
-<body>
-    <div class="app-container">
-        <div class="header">
-            <h1>🚀 N8N Workflows</h1>
-            <p>Mobile Automation Platform</p>
-        </div>
-        
-        <div class="search-container">
-            <input type="text" class="search-box" placeholder="Search workflows..." id="searchInput">
-            <div class="filters">
-                <button class="filter-btn active" data-trigger="all">All</button>
-                <button class="filter-btn" data-trigger="Webhook">Webhook</button>
-                <button class="filter-btn" data-trigger="Scheduled">Scheduled</button>
-                <button class="filter-btn" data-trigger="Manual">Manual</button>
-                <button class="filter-btn" data-trigger="Complex">Complex</button>
-            </div>
-        </div>
-        
-        <div class="stats-grid" id="statsGrid">
-            <div class="stat-card">
-                <div class="stat-number" id="totalWorkflows">-</div>
-                <div class="stat-label">Total Workflows</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number" id="activeWorkflows">-</div>
-                <div class="stat-label">Active</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number" id="integrations">-</div>
-                <div class="stat-label">Integrations</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number" id="nodes">-</div>
-                <div class="stat-label">Total Nodes</div>
-            </div>
-        </div>
-        
-        <div class="workflows-list" id="workflowsList">
-            <div class="loading">Loading workflows...</div>
-        </div>
-    </div>
-    
-    <button class="fab" onclick="refreshData()">🔄</button>
-    
-    <script>
-        let currentFilters = {
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>N8N Workflows - Mobile App</title> <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:linear-gradient(135deg,#667eea 0,#764ba2 100%);min-height:100vh;color:#333}.app-container{max-width:100%;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 20px rgba(0,0,0,.1)}.header{background:linear-gradient(135deg,#667eea 0,#764ba2 100%);color:#fff;padding:20px;text-align:center;position:sticky;top:0;z-index:100}.header h1{font-size:24px;margin-bottom:5px}.header p{opacity:.9;font-size:14px}.search-container{padding:20px;background:#f8f9fa;border-bottom:1px solid #e9ecef}.search-box{width:100%;padding:15px;border:2px solid #e9ecef;border-radius:25px;font-size:16px;outline:0;transition:all .3s ease}.search-box:focus{border-color:#667eea;box-shadow:0 0 0 3px rgba(102,126,234,.1)}.filters{display:flex;gap:10px;margin-top:15px;flex-wrap:wrap}.filter-btn{padding:8px 16px;border:1px solid #ddd;background:#fff;border-radius:20px;font-size:14px;cursor:pointer;transition:all .3s ease}.filter-btn.active{background:#667eea;color:#fff;border-color:#667eea}.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;padding:20px}.stat-card{background:#fff;padding:20px;border-radius:15px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.1)}.stat-number{font-size:28px;font-weight:700;color:#667eea;margin-bottom:5px}.stat-label{font-size:14px;color:#666}.workflows-list{padding:0 20px 20px}.workflow-card{background:#fff;margin-bottom:15px;border-radius:15px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.1);transition:transform .3s ease}.workflow-card:hover{transform:translateY(-2px)}.workflow-title{font-size:18px;font-weight:700;margin-bottom:8px;color:#333}.workflow-description{color:#666;font-size:14px;line-height:1.5;margin-bottom:15px}.workflow-meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}.meta-tag{background:#f8f9fa;padding:4px 8px;border-radius:12px;font-size:12px;color:#666}.workflow-actions{display:flex;gap:10px}.action-btn{padding:8px 16px;border:none;border-radius:20px;font-size:14px;cursor:pointer;transition:all .3s ease}.btn-primary{background:#667eea;color:#fff}.btn-secondary{background:#f8f9fa;color:#666}.loading{text-align:center;padding:40px;color:#666}.error{background:#fee;color:#c33;padding:15px;border-radius:10px;margin:20px;text-align:center}.fab{position:fixed;bottom:20px;right:20px;width:60px;height:60px;background:#667eea;color:#fff;border:none;border-radius:50%;font-size:24px;cursor:pointer;box-shadow:0 4px 15px rgba(102,126,234,.3);transition:all .3s ease}.fab:hover{transform:scale(1.1)}@media (max-width:480px){.stats-grid{grid-template-columns:1fr}.filters{justify-content:center}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="app-container"> <div class="header"> <h1>🚀 N8N Workflows</h1> <p>Mobile Automation Platform</p> </div> <div class="search-container"> <input class="search-box" placeholder="Search workflows..." id="searchInput"> <div class="filters"> <button class="filter-btn active" data-trigger="all">All</button> <button class="filter-btn" data-trigger="Webhook">Webhook</button> <button class="filter-btn" data-trigger="Scheduled">Scheduled</button> <button class="filter-btn" data-trigger="Manual">Manual</button> <button class="filter-btn" data-trigger="Complex">Complex</button> </div> </div> <div class="stats-grid" id="statsGrid"> <div class="stat-card"> <div class="stat-number" id="totalWorkflows">-</div> <div class="stat-label">Total Workflows</div> </div> <div class="stat-card"> <div class="stat-number" id="activeWorkflows">-</div> <div class="stat-label">Active</div> </div> <div class="stat-card"> <div class="stat-number" id="integrations">-</div> <div class="stat-label">Integrations</div> </div> <div class="stat-card"> <div class="stat-number" id="nodes">-</div> <div class="stat-label">Total Nodes</div> </div> </div> <div class="workflows-list" id="workflowsList"> <div class="loading">Loading workflows...</div> </div> </div> <button class="fab" onclick="refreshData()">🔄</button> <script> let currentFilters = {
             trigger: 'all',
             complexity: 'all',
             active_only: false
@@ -400,7 +150,45 @@
         
         // Initialize app
         loadStats();
-        loadWorkflows();
-    </script>
-</body>
-</html>
+        loadWorkflows(); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

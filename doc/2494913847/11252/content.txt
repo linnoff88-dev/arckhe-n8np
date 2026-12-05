@@ -89,7 +89,7 @@ Texto:
 
 * No OpenAI, adicione detalhes ao System Prompt para melhorar a qualidade visual:
 
-  ```  You are a cARCKHÉtic director. Create highly detailed prompts for macro shots in ASMR style, using vivid descriptions of light, texture, and atmosphere.
+  ```  You are a cinematic director. Create highly detailed prompts for macro shots in ASMR style, using vivid descriptions of light, texture, and atmosphere.
   ```
 * Resultado: vídeos com mais textura e realismo.
 
@@ -209,12 +209,12 @@ Gerar vídeos ASMR com IA totalmente no piloto automático e sem escrever códig
   * **Model:** GPT-4 (ou GPT-3.5 para menor custo)
   * **System Prompt:**
 
-    `    You are an AI video prompt assistant. Based on the user input, prepare a cARCKHÉtic prompt for a high-quality ASMR video.
+    `    You are an AI video prompt assistant. Based on the user input, prepare a cinematic prompt for a high-quality ASMR video.
     `
   * U**ser Prompt:
 **    Combine os campos do Google Sheets:
 
-     `   Create a cARCKHÉtic macro shot of {{substance}} mixed with {{liquid}} causing {{reaction}} and transforming into {{transformation}}. Art style: {{art_style}}.
+     `   Create a cinematic macro shot of {{substance}} mixed with {{liquid}} causing {{reaction}} and transforming into {{transformation}}. Art style: {{art_style}}.
     
 `* Habilite Si**mplify Output p**ara facilitar o uso no próximo nó.
 

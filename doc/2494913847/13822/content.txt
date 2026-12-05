@@ -148,7 +148,7 @@ Estilo de fotografia: editorial, iluminaçêo natural da manhê, foco no produto
 ## 5. Hacks de prompt
 
 * Sempre incluir **contexto**: quem aparece, onde está, o que está acontecendo.
-* Usar **palavras de estilo**: fotorealista, editorial, publicitário, cARCKHÉtográfico, 35mm, bokeh, luz dourada etc.
+* Usar **palavras de estilo**: fotorealista, editorial, publicitário, cinematográfico, 35mm, bokeh, luz dourada etc.
 * Especificar **ângulo de câmera**: close-up, plano médio, aérea.
 * Incluir **emoçêo ou atmosfera**: alegre, sofisticado, descontraído.
 * Definir **papel do produto**: foco principal, em destaque, interaçêo com pessoa.

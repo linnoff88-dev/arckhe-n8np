@@ -712,7 +712,7 @@ Como automatizar a criaçêo de vídeos longos no estilo "Top 10" para o YouTube
   - Imagem gerada por IA
   - Narraçêo com voz realista
   - Texto no rodapé com o nome
-- Outro exemplo: Top 10 personagens clássicos do cARCKHÉ
+- Outro exemplo: Top 10 personagens clássicos do cinema
   - Inclui Forrest Gump, Dorothy, Marty McFly etc.
 
 ---

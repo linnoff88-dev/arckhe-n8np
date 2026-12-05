@@ -1301,7 +1301,7 @@
 | [runway](tags/runway.md) | 5 |
 | [receptionist](tags/receptionist.md) | 5 |
 | [qualified](tags/qualified.md) | 5 |
-| [cARCKHÉtic](https://linnoff88-dev.github.io/arckhe-n8np/) | 5 |
+| [cinematic](https://linnoff88-dev.github.io/arckhe-n8np/) | 5 |
 | [e](https://linnoff88-dev.github.io/arckhe-n8np/) | 5 |
 | [energy](tags/energy.md) | 5 |
 | [course](tags/course.md) | 5 |

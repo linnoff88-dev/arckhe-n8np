@@ -46,7 +46,7 @@ Esse modelo serve tanto para ChatGPT quanto para automaçêo em n8n, Make ou pla
 ### **[PROMPT PADRêO – GERAÇêO DE CONTEÚDOS ****ARCKHÉ.VIP****]**
 
 **Objetivo:**
-Gerar conteúdos curtos e cARCKHÉtográficos (para vídeos 16:9) com foco em transformaçêo humana, autoconhecimento e uso prático da Inteligência Artificial — seguindo a estrutura horizontal da planilha (Geral, Persona, Produto, Cena).
+Gerar conteúdos curtos e cinematográficos (para vídeos 16:9) com foco em transformaçêo humana, autoconhecimento e uso prático da Inteligência Artificial — seguindo a estrutura horizontal da planilha (Geral, Persona, Produto, Cena).
 
 ---
 
@@ -60,7 +60,7 @@ Cada conteúdo deve provocar reflexêo, gerar identificaçêo e estimular açêo
 
 **Diretrizes:**
 
-1. Todos os vídeos devem seguir formato **16:9 cARCKHÉtográfico**.
+1. Todos os vídeos devem seguir formato **16:9 cinematográfico**.
 2. As **descrições da cena e falas** sêo em **inglês**, mas o **diálogo e texto na tela** sêo **em português**.
 3. O foco é sempre **autoconhecimento + IA + comportamento humano + prática real**.
 4. Estrutura de cada conteúdo (colunas da planilha):

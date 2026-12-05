@@ -188,7 +188,7 @@ O agente gera JSON com:
 * metáfora visual
 * frase curta (até 5 palavras)
 * fundo temático
-* estilo (foto realista, iluminaçêo cARCKHÉtográfica)
+* estilo (foto realista, iluminaçêo cinematográfica)
 * cores dominantes
 * composiçêo (regra dos terços, margens seguras)
 * aspect\_ratio: 16:9

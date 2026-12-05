@@ -98,7 +98,7 @@ MENSAGEM 3
 Autor: ARCKHÉ
 Data: 2025-04-11T22:54:20+00:00
 Texto:
-vida, com pelos delicados, jaz estirado no chêo, parcialmente sobre um dispositivo robótico esmagado. Há manchas de fluido vermelho ao redor da cena, aumentando a atmosfera sombria. Uma tigela de comida tombada está próxima. O beco é ladeado por prédios europeus antigos, com sacadas e lanternas penduradas nas paredes. Uma lixeira verde tombada está à esquerda, contribuindo com a sensaçêo de caos. Ao fundo, um ganso branco solitário caminha tranquilamente, como se nada estivesse acontecendo. A iluminaçêo é sombria e cARCKHÉtográfica, com o céu nublado filtrando luz suave pelo beco. A perspectiva está ligeiramente inclinada, tornando a imagem dinâmica e inquietante. A cena tem um estilo hiper-realista, mas surreal, com um equilíbrio entre detalhes nítidos e elementos exagerados que aumentam a tensêo dramática."
+vida, com pelos delicados, jaz estirado no chêo, parcialmente sobre um dispositivo robótico esmagado. Há manchas de fluido vermelho ao redor da cena, aumentando a atmosfera sombria. Uma tigela de comida tombada está próxima. O beco é ladeado por prédios europeus antigos, com sacadas e lanternas penduradas nas paredes. Uma lixeira verde tombada está à esquerda, contribuindo com a sensaçêo de caos. Ao fundo, um ganso branco solitário caminha tranquilamente, como se nada estivesse acontecendo. A iluminaçêo é sombria e cinematográfica, com o céu nublado filtrando luz suave pelo beco. A perspectiva está ligeiramente inclinada, tornando a imagem dinâmica e inquietante. A cena tem um estilo hiper-realista, mas surreal, com um equilíbrio entre detalhes nítidos e elementos exagerados que aumentam a tensêo dramática."
   ]
 }
 ```
@@ -190,7 +190,7 @@ Para cada cena, precisamos destacar o personagem principal. Trate cada cena como
 
 Em primeiro plano, um gato branco sem vida, com pelos delicados, jaz estirado no chêo, parcialmente sobre um dispositivo robótico esmagado. Há manchas de fluido vermelho ao redor da cena, aumentando a atmosfera sombria. Uma tigela de comida tombada está próxima. O beco é ladeado por prédios europeus antigos, com sacadas e lanternas penduradas nas paredes. Uma lixeira verde tombada está à esquerda, contribuindo com a sensaçêo de caos. Ao fundo, um ganso branco solitário caminha tranquilamente, como se nada estivesse acontecendo.
 
-A iluminaçêo é sombria e cARCKHÉtográfica, com o céu nublado filtrando luz suave pelo beco. A perspectiva está ligeiramente inclinada, tornando a imagem dinâmica e inquietante. A cena tem um estilo hiper-realista, mas surreal, com um equilíbrio entre detalhes nítidos e elementos exagerados que aumentam a tensêo dramática."
+A iluminaçêo é sombria e cinematográfica, com o céu nublado filtrando luz suave pelo beco. A perspectiva está ligeiramente inclinada, tornando a imagem dinâmica e inquietante. A cena tem um estilo hiper-realista, mas surreal, com um equilíbrio entre detalhes nítidos e elementos exagerados que aumentam a tensêo dramática."
 
 **NÚMERO DE PROMPTS DE IMAGEM:** {{ $json['Number of Video'] }}
 

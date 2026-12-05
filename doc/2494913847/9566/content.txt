@@ -166,7 +166,7 @@ Segue o **passo a passo completo** do sistema automatizado para gerar **vídeos 
 * **Nó**: `OpenAI GPT-Image-1`
 * **Prompt**:
 
-  * "Renderizaçêo 3D estilo low poly, sombras marcadas, cARCKHÉtográfico estilo Unreal Engine"
+  * "Renderizaçêo 3D estilo low poly, sombras marcadas, cinematográfico estilo Unreal Engine"
 * **Saída**: 10 imagens .png de cada cena
 
 ---

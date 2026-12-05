@@ -262,7 +262,7 @@ Gere um prompt detalhado para um gerador de imagens por IA. O tema é um gato ma
 
 **Exemplo de Prompt de Imagem Gerado:**
 
-Um gato malhado esperto arma uma armadilha em uma cozinha moderna, segurando delicadamente uma cordinha com a pata. A armadilha consiste em uma peneira de metal, posicionada sobre um pedaço de queijo triangular em um descanso cinza. Um pequeno rato marrom se aproxima cautelosamente do queijo, sem saber da armadilha iminente. O gato observa em silêncio com os olhos focados, pronto para soltar a corda. Iluminaçêo suave e quente e profundidade de campo rasa destacam a tensêo humorística da cena. Ao fundo, detalhes sutis da cozinha, como paredes com azulejos e bancadas de madeira, reforçam a atmosfera doméstica acolhedora. A imagem é nítida, fotorrealista, divertida e cARCKHÉtográfica, com uma paleta de cores natural e narrativa encantadora.
+Um gato malhado esperto arma uma armadilha em uma cozinha moderna, segurando delicadamente uma cordinha com a pata. A armadilha consiste em uma peneira de metal, posicionada sobre um pedaço de queijo triangular em um descanso cinza. Um pequeno rato marrom se aproxima cautelosamente do queijo, sem saber da armadilha iminente. O gato observa em silêncio com os olhos focados, pronto para soltar a corda. Iluminaçêo suave e quente e profundidade de campo rasa destacam a tensêo humorística da cena. Ao fundo, detalhes sutis da cozinha, como paredes com azulejos e bancadas de madeira, reforçam a atmosfera doméstica acolhedora. A imagem é nítida, fotorrealista, divertida e cinematográfica, com uma paleta de cores natural e narrativa encantadora.
 
 **Geraçêo de Imagem com IA da OpenAI**
 

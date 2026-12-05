@@ -13,13 +13,13 @@ MENSAGEM 1
 Autor: ARCKHÉ
 Data: 2025-11-06T02:16:28+00:00
 Texto:
-**Versêo final aprimorada** do prompt, já **otimizada para vídeo 16:9 realista**, com instruções detalhadas de **emoçêo facial, olhar, gestos e atmosfera cARCKHÉtográfica**, mantendo o texto falado e exibido em **português**.
+**Versêo final aprimorada** do prompt, já **otimizada para vídeo 16:9 realista**, com instruções detalhadas de **emoçêo facial, olhar, gestos e atmosfera cinematográfica**, mantendo o texto falado e exibido em **português**.
 
 ---
 
-## **Prompt CARCKHÉtográfico — ****ARCKHÉ.VIP**** (Bilingual Version)**
+## **Prompt Cinematográfico — ****ARCKHÉ.VIP**** (Bilingual Version)**
 
-```Generate a 16:9 cARCKHÉtic video.
+```Generate a 16:9 cinematic video.
 
 Language: English (scene and directions) + Portuguese (spoken and on-screen text)
 
@@ -57,7 +57,7 @@ Final scene: the ARCKHÉ.VIP logo fades in softly with a brief sparkle effect wh
 
 ### **Características desta versêo**
 
-* **16:9 cARCKHÉtic framing**
+* **16:9 cinematic framing**
 * **Expressões realistas:** foco → sorriso leve → confiança → emoçêo
 * **Luz natural e atmosfera de descoberta**
 * **Tom inspirador e humano** (ideal para campanhas de educaçêo, IA e comunidade)
@@ -85,7 +85,7 @@ Se você quer que **apenas a fala e o texto visível no vídeo (legenda e slogan
 
 ## **Prompt Final Bilíngue Corrigido (Compatível com Sora / Runway / Pika)**
 
-```Generate a 16:9 cARCKHÉtic video.
+```Generate a 16:9 cinematic video.
 
 Language: English (scene and instructions) + Portuguese (spoken and on-screen text)
 
