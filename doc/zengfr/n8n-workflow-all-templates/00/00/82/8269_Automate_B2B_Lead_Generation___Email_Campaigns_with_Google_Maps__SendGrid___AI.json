@@ -319,7 +319,7 @@
     },
     {
       "id": "695700bf-ddbf-4545-9705-e35dffdcefaf",
-      "name": "When clicking âExecute workflowâ",
+      "name": "When clicking ‘Execute workflow’",
       "type": "n8n-nodes-base.manualTrigger",
       "position": [
         -3168,
@@ -2810,7 +2810,7 @@
         ]
       ]
     },
-    "When clicking âExecute workflowâ": {
+    "When clicking ‘Execute workflow’": {
       "main": [
         [
           {
